@@ -1,0 +1,106 @@
+{
+  "round": 5,
+  "stats": {
+    "headline/own": {
+      "sports_fan": [
+        3.709,
+        3.709
+      ],
+      "entertainment_fan": [
+        3.709,
+        3.709
+      ],
+      "current_affairs_fan": [
+        9.559,
+        9.559
+      ]
+    },
+    "defined/own": {
+      "sports_fan": [
+        1.136,
+        1.136
+      ]
+    },
+    "story/other": {
+      "sports_fan": [
+        0.722,
+        2.381
+      ],
+      "current_affairs_fan": [
+        0.0,
+        3.953
+      ],
+      "entertainment_fan": [
+        0.0,
+        1.573
+      ]
+    },
+    "detail/other": {
+      "sports_fan": [
+        1.0,
+        5.559
+      ],
+      "entertainment_fan": [
+        0.0,
+        5.752
+      ],
+      "current_affairs_fan": [
+        0.0,
+        2.85
+      ]
+    },
+    "headline/other": {
+      "sports_fan": [
+        13.268,
+        13.268
+      ],
+      "entertainment_fan": [
+        13.268,
+        13.268
+      ],
+      "current_affairs_fan": [
+        7.417,
+        7.417
+      ]
+    },
+    "defined/other": {
+      "entertainment_fan": [
+        1.136,
+        1.136
+      ],
+      "current_affairs_fan": [
+        1.136,
+        1.136
+      ]
+    },
+    "story/own": {
+      "entertainment_fan": [
+        1.244,
+        2.381
+      ],
+      "sports_fan": [
+        0.85,
+        1.573
+      ]
+    },
+    "detail/own": {
+      "current_affairs_fan": [
+        2.658,
+        4.752
+      ],
+      "entertainment_fan": [
+        0.85,
+        1.85
+      ],
+      "sports_fan": [
+        0,
+        1
+      ]
+    }
+  },
+  "rules": [
+    "[all] State the answer's kind and field, such as job or type of thing, without adding a description that identifies it without the news.",
+    "[headline] Hinge the clue on a story-specific fact. If stock phrases or general knowledge still suggest the answer without the news, rewrite it.",
+    "[detail] If the answer's kind has only a few well-known members, name a broader kind so guessing and crossings cannot replace the detail."
+  ]
+}

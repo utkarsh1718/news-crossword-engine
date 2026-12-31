@@ -1,0 +1,6 @@
+.env
+.venv/
+__pycache__/
+# full article text is copyrighted: keep it local
+data/
+setup_report.txt

@@ -1,0 +1,252 @@
+{
+  "puzzle_id": "round-1",
+  "news_date": "2026-12-26",
+  "grid": [
+    "####B#S#P",
+    "##STAMINA",
+    "##U#C#T#L",
+    "B#C#K#C#H",
+    "O#HARJO#I",
+    "X#E#O#M#N",
+    "I#T#O###H",
+    "N###M###A",
+    "GONGS####"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "BACKROOMS",
+      "clue": "Where Kane Parsons found eerie spaces and a box-office record",
+      "topic": "entertainment",
+      "source": {
+        "title": "The ultimate slobbing-out guide: 40 old and new films and TV shows to binge on",
+        "url": "https://www.theguardian.com/film/2026/dec/26/films-tv-for-christmas-holiday-best-2026-family-favourites-classics",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "SITCOM",
+      "clue": "Amandaland is one, ripe for a textbook lie-that-escalates",
+      "topic": "entertainment",
+      "source": {
+        "title": "Amandaland: The Ghost of Christmas Past review – a perfectly curled ribbon of festive ridiculousness",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/amandaland-the-ghost-of-christmas-past-review-a-perfectly-curled-ribbon-of-festive-ridiculousness",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "PALHINHA",
+      "clue": "He's gone to Benfica, but De Zerbi will never forget him",
+      "topic": "sports",
+      "source": {
+        "title": "De Zerbi says Tottenham must spend in January to keep up with competition",
+        "url": "https://www.theguardian.com/football/2026/dec/25/de-zerbi-says-tottenham-must-spend-in-january-to-keep-up-with-competition",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 2,
+      "col": 3,
+      "answer": "STAMINA",
+      "clue": "Staying power Lulamba's camp reckons won't be a Gold Cup problem",
+      "topic": "sports",
+      "source": {
+        "title": "Lulamba makes serious Gold Cup statement with outstanding King George win",
+        "url": "https://www.theguardian.com/sport/2026/dec/26/lulamba-serious-gold-cup-statement-outstanding-king-george-vi-chase-win-horse-racing-tips",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "SUCHET",
+      "clue": "David who joins the fun in Ludwig's Christmas special",
+      "topic": "entertainment",
+      "source": {
+        "title": "Boxing Day TV: David Suchet stars in the fun Ludwig Christmas special",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/boxing-day-tv-david-suchet-stars-in-the-fun-ludwig-christmas-special",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "BOXING",
+      "clue": "___ Day, when squeezed shoppers may leave UK high streets quieter",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Fewer shoppers expected on UK high streets for Boxing Day sales as households squeezed",
+        "url": "https://www.theguardian.com/business/2026/dec/26/fewer-shoppers-expected-on-uk-high-streets-for-boxing-day-sales-as-households-squeezed",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "HARJO",
+      "clue": "Sterlin who made Reservation Dogs before steering Ethan Hawke's The Lowdown",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Lowdown review – can someone please shower Ethan Hawke with all the awards?",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/the-lowdown-review-can-someone-please-shower-ethan-hawke-with-all-the-awards",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "GONGS",
+      "clue": "Shiny rewards John Crace says politicians pocket for being loyal",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Flounce of the year? Keir – it’s our 2026 alternative politics awards | John Crace",
+        "url": "https://www.theguardian.com/politics/2026/dec/26/john-crace-2026-alternative-politics-awards",
+        "published_date": "2026-12-26"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "PALHINHA"
+        },
+        {
+          "word": "4D",
+          "guess": "SUCHET"
+        },
+        {
+          "word": "5D",
+          "guess": "BOXING"
+        },
+        {
+          "word": "7A",
+          "guess": "GONGS"
+        },
+        {
+          "word": "4A",
+          "guess": "STAMINA"
+        },
+        {
+          "word": "6A",
+          "guess": "HARJO"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BACKROOMS"
+        },
+        {
+          "word": "4D",
+          "guess": "SUCHET"
+        },
+        {
+          "word": "5D",
+          "guess": "BOXING"
+        },
+        {
+          "word": "2D",
+          "guess": "SITCOM"
+        },
+        {
+          "word": "4A",
+          "guess": "STAMINA"
+        },
+        {
+          "word": "6A",
+          "guess": "HARJO"
+        },
+        {
+          "word": "7A",
+          "guess": "GIFTS"
+        },
+        {
+          "word": "7A",
+          "guess": "GONGS"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "BOXING"
+        },
+        {
+          "word": "4D",
+          "guess": "SUCHET"
+        },
+        {
+          "word": "2D",
+          "guess": "SITCOM"
+        },
+        {
+          "word": "4A",
+          "guess": "STAMINA"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": "HARJO"
+        },
+        {
+          "word": "7A",
+          "guess": "GOALS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

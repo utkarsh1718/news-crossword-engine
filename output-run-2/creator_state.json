@@ -1,0 +1,105 @@
+{
+  "round": 3,
+  "stats": {
+    "story/other": {
+      "sports_fan": [
+        0.0,
+        4.422
+      ],
+      "entertainment_fan": [
+        0.0,
+        4.422
+      ],
+      "current_affairs_fan": [
+        0.0,
+        5.145
+      ]
+    },
+    "defined/other": {
+      "sports_fan": [
+        1.445,
+        2.295
+      ],
+      "entertainment_fan": [
+        0.722,
+        0.722
+      ],
+      "current_affairs_fan": [
+        1.573,
+        1.573
+      ]
+    },
+    "detail/own": {
+      "sports_fan": [
+        0.722,
+        0.722
+      ]
+    },
+    "story/own": {
+      "sports_fan": [
+        1.573,
+        2.573
+      ],
+      "entertainment_fan": [
+        1.573,
+        2.573
+      ],
+      "current_affairs_fan": [
+        0.85,
+        1.85
+      ]
+    },
+    "headline/own": {
+      "sports_fan": [
+        6.995,
+        6.995
+      ],
+      "current_affairs_fan": [
+        2.573,
+        2.573
+      ],
+      "entertainment_fan": [
+        1,
+        1
+      ]
+    },
+    "headline/other": {
+      "sports_fan": [
+        3.573,
+        3.573
+      ],
+      "entertainment_fan": [
+        9.567,
+        9.567
+      ],
+      "current_affairs_fan": [
+        7.995,
+        7.995
+      ]
+    },
+    "defined/own": {
+      "entertainment_fan": [
+        1.573,
+        1.573
+      ],
+      "current_affairs_fan": [
+        0.722,
+        0.722
+      ]
+    },
+    "detail/other": {
+      "entertainment_fan": [
+        0.0,
+        0.722
+      ],
+      "current_affairs_fan": [
+        0.0,
+        0.722
+      ]
+    }
+  },
+  "rules": [
+    "[headline] Choose answers that require knowing the headline's story; reject clues solvable through general knowledge, familiar phrases or a plain description.",
+    "[story] Answer with the person or thing central to the article's main point, never a passing participant, side credit or minor quoted voice."
+  ]
+}

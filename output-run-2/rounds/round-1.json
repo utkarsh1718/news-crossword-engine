@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-1",
+  "news_date": "2026-12-26",
+  "grid": [
+    "P#L###C##",
+    "A#U###H##",
+    "L#MAGNIN#",
+    "H#L###L#D",
+    "INEOS#D#O",
+    "N#Y###C#N",
+    "H##SOFA#K",
+    "A#####R#E",
+    "###COMEDY"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "PALHINHA",
+      "clue": "'Top guy' De Zerbi won't forget, as he urges January spending",
+      "topic": "sports",
+      "source": {
+        "title": "De Zerbi says Tottenham must spend in January to keep up with competition",
+        "url": "https://www.theguardian.com/football/2026/dec/25/de-zerbi-says-tottenham-must-spend-in-january-to-keep-up-with-competition",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "LUMLEY",
+      "clue": "Actor playing the challenging mum dropped at the airport on Christmas Eve",
+      "topic": "entertainment",
+      "source": {
+        "title": "Amandaland: The Ghost of Christmas Past review – a perfectly curled ribbon of festive ridiculousness",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/amandaland-the-ghost-of-christmas-past-review-a-perfectly-curled-ribbon-of-festive-ridiculousness",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "CHILDCARE",
+      "clue": "China hopes boosting this will tackle a looming population crunch",
+      "topic": "current_affairs",
+      "source": {
+        "title": "China hopes boosting childcare will address looming demographic crisis",
+        "url": "https://www.theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "MAGNIN",
+      "clue": "Coach who steered Lausanne into the Conference League, then left",
+      "topic": "sports",
+      "source": {
+        "title": "United in struggle: how Lausanne, another Ineos club, also sit rock bottom",
+        "url": "https://www.theguardian.com/football/2026/dec/25/united-in-struggle-how-lausanne-another-ineos-club-also-sit-rock-bottom",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "DONKEY",
+      "clue": "Braying cousin of the horse, now a Masked Singer disguise",
+      "topic": "entertainment",
+      "source": {
+        "title": "Boxing Day TV: David Suchet stars in the fun Ludwig Christmas special",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/boxing-day-tv-david-suchet-stars-in-the-fun-ludwig-christmas-special",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "INEOS",
+      "clue": "Owner named in a 'United in struggle' tale of rock-bottom woe",
+      "topic": "sports",
+      "source": {
+        "title": "United in struggle: how Lausanne, another Ineos club, also sit rock bottom",
+        "url": "https://www.theguardian.com/football/2026/dec/25/united-in-struggle-how-lausanne-another-ineos-club-also-sit-rock-bottom",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 4,
+      "answer": "SOFA",
+      "clue": "Comfy seat for snapping up Boxing Day bargains online",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Fewer shoppers expected on UK high streets for Boxing Day sales as households squeezed",
+        "url": "https://www.theguardian.com/business/2026/dec/26/fewer-shoppers-expected-on-uk-high-streets-for-boxing-day-sales-as-households-squeezed",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "COMEDY",
+      "clue": "Gruev's long-range own goal was pure this, and Leeds sank",
+      "topic": "sports",
+      "source": {
+        "title": "Gruev’s comedy long-range own goal sinks Leeds as Aston Villa extend unbeaten run",
+        "url": "https://www.theguardian.com/football/2026/dec/26/aston-villa-leeds-premier-league-match-report",
+        "published_date": "2026-12-26"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "CHILDCARE"
+        },
+        {
+          "word": "4A",
+          "guess": "MAGNIN"
+        },
+        {
+          "word": "6A",
+          "guess": "INEOS"
+        },
+        {
+          "word": "8A",
+          "guess": "COMEDY"
+        },
+        {
+          "word": "1D",
+          "guess": "PALHINHA"
+        },
+        {
+          "word": "7A",
+          "guess": "SOFA"
+        },
+        {
+          "word": "5D",
+          "guess": "DONKEY"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "COMEDY"
+        },
+        {
+          "word": "2D",
+          "guess": "LUMLEY"
+        },
+        {
+          "word": "3D",
+          "guess": "CHILDCARE"
+        },
+        {
+          "word": "6A",
+          "guess": "INEOS"
+        },
+        {
+          "word": "7A",
+          "guess": "SOFA"
+        },
+        {
+          "word": "5D",
+          "guess": "DONKEY"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "CHILDCARE"
+        },
+        {
+          "word": "8A",
+          "guess": "COMEDY"
+        },
+        {
+          "word": "6A",
+          "guess": "INEOS"
+        },
+        {
+          "word": "7A",
+          "guess": "SOFA"
+        },
+        {
+          "word": "5D",
+          "guess": "DONKEY"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

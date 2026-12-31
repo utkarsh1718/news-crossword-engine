@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-4",
+  "news_date": "2026-12-29",
+  "grid": [
+    "##C#G##H#",
+    "#SOPRANO#",
+    "##H#I##R#",
+    "#ZELDA#M#",
+    "##S###BUG",
+    "KNICKS#Z#",
+    "##O######",
+    "CENTURION",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "COHESION",
+      "clue": "Glue Europe needs, with courage, to face China's economic threat",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Europe needs cohesion and courage to tackle China’s economic threat and avoid further tilt to right | George Magnus",
+        "url": "https://www.theguardian.com/business/2026/dec/29/europe-needs-cohesion-and-courage-to-tackle-chinas-economic-threat-and-avoid-further-tilt-to-right",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "GRID",
+      "clue": "Britain's wiring, whose operator spends almost £5bn keeping lights on",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Great Britain’s grid operator to spend almost £5bn to keep lights on in 2026",
+        "url": "https://www.theguardian.com/business/2026/dec/29/great-britain-energy-operator-neso-spend-5bn-rebalance-grid",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "HORMUZ",
+      "clue": "Narrow passage off Iran whose blockade squeezed American drivers' wallets",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Record-high gas prices, AI and inflation: the 2026 US economy in six charts",
+        "url": "https://www.theguardian.com/business/2026/dec/29/us-economy-in-charts-2026",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 2,
+      "col": 2,
+      "answer": "SOPRANO",
+      "clue": "Leontyne Price's voice type, the highest female singing range",
+      "topic": "entertainment",
+      "source": {
+        "title": "The spellbinding soprano who changed the world: Leontyne Price at 100",
+        "url": "https://www.theguardian.com/music/2026/dec/29/leontyne-price-at-100-the-spellbinding-soprano-who-changed-the-world",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 2,
+      "answer": "ZELDA",
+      "clue": "Nintendo princess, spelt from Z to A, awaiting her film",
+      "topic": "entertainment",
+      "source": {
+        "title": "Why 2026 was the best year for gamer cinema yet",
+        "url": "https://www.theguardian.com/film/2026/dec/29/why-2026-was-the-best-year-for-gamer-cinema-yet",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 7,
+      "answer": "BUG",
+      "clue": "Creepy-crawly sort of fault threatening millions of UK tellies in 2038",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Millions of UK televisions may stop working in 2038 owing to Y2K-style bug",
+        "url": "https://www.theguardian.com/technology/2026/dec/29/millions-of-uk-televisions-may-stop-working-in-2038-owing-to-y2k-style-bug",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "KNICKS",
+      "clue": "NBA's New York champs, first since 1973, sounding like shaving cuts",
+      "topic": "sports",
+      "source": {
+        "title": "US sports in 2026 showcased on-field magic … and a creeping fear of the outside world",
+        "url": "https://www.theguardian.com/sport/2026/dec/29/us-sports-2026",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "CENTURION",
+      "clue": "South African ground where England crumbled, named like a Roman officer",
+      "topic": "sports",
+      "source": {
+        "title": "England reduced to rubble as South Africa win second Test to level series",
+        "url": "https://www.theguardian.com/sport/2026/dec/29/south-africa-england-second-test-day-four-match-report-cricket",
+        "published_date": "2026-12-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "COHESION"
+        },
+        {
+          "word": "4A",
+          "guess": "SOPRANO"
+        },
+        {
+          "word": "7A",
+          "guess": "KNICKS"
+        },
+        {
+          "word": "2D",
+          "guess": "GRID"
+        },
+        {
+          "word": "6A",
+          "guess": "BUG"
+        },
+        {
+          "word": "8A",
+          "guess": "CENTURION"
+        },
+        {
+          "word": "3D",
+          "guess": "HORMUZ"
+        },
+        {
+          "word": "5A",
+          "guess": "ZELDA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "SOPRANO"
+        },
+        {
+          "word": "1D",
+          "guess": "COHESION"
+        },
+        {
+          "word": "6A",
+          "guess": "BUG"
+        },
+        {
+          "word": "2D",
+          "guess": "GRID"
+        },
+        {
+          "word": "8A",
+          "guess": "CENTURION"
+        },
+        {
+          "word": "3D",
+          "guess": "HORMUZ"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "KNICKS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "COHESION"
+        },
+        {
+          "word": "3D",
+          "guess": "HORMUZ"
+        },
+        {
+          "word": "2D",
+          "guess": "GRID"
+        },
+        {
+          "word": "4A",
+          "guess": "SOPRANO"
+        },
+        {
+          "word": "6A",
+          "guess": "BUG"
+        },
+        {
+          "word": "7A",
+          "guess": "KNICKS"
+        },
+        {
+          "word": "8A",
+          "guess": "CENTURION"
+        },
+        {
+          "word": "5A",
+          "guess": "ZELDA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}

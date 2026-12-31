@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-3",
+  "news_date": "2026-12-28",
+  "grid": [
+    "#BRAZIL##",
+    "#I#####D#",
+    "ITOJE##O#",
+    "#C#O#G#L#",
+    "#O#B#H#P#",
+    "#IPSWICH#",
+    "#N###B#I#",
+    "#####L#N#",
+    "TAJANI#S#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "BRAZIL",
+      "clue": "Country leading Latin America's left in denouncing Trump's Cuba move",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Brazil leads leftwing Latin America in denouncing Trump’s Cuba attack",
+        "url": "https://www.theguardian.com/world/2026/dec/28/brazil-leftwing-latin-america-denounce-trump-cuba-attack",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "BITCOIN",
+      "clue": "Investment that may have run out of hype in 2026",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Was 2026 the year that bitcoin ran out of hype? | Nils Pratley",
+        "url": "https://www.theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 8,
+      "answer": "DOLPHINS",
+      "clue": "Animals behind the 'close encounters' in an underwater love letter",
+      "topic": "entertainment",
+      "source": {
+        "title": "Dolphins: My Close Encounters review – a beautiful love letter to the underwater world",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/28/dolphins-my-close-encounters-netflix-review",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "ITOJE",
+      "clue": "Rugby player whose incident-laden game ended with Exeter wriggling free",
+      "topic": "sports",
+      "source": {
+        "title": "Slade delivers another Christmas hit for Exeter with tense win against Saracens",
+        "url": "https://www.theguardian.com/sport/2026/dec/27/exeter-saracens-prem-rugby-union-match-report",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 4,
+      "answer": "JOBS",
+      "clue": "Poundstretcher has thousands of these hanging in the balance",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Poundstretcher nears administration, putting thousands of jobs at risk",
+        "url": "https://www.theguardian.com/business/2026/dec/28/poundstretcher-nears-administration-thousands-of-jobs-at-risk",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 6,
+      "answer": "GHIBLI",
+      "clue": "Studio behind a writer's feelgood movie for when direction feels lost",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Whenever I feel like I’ve lost my direction’: why Kiki’s Delivery Service is my feelgood movie",
+        "url": "https://www.theguardian.com/film/2026/dec/28/kikis-delivery-service-hayao-miyazaki-feelgood-movie",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 2,
+      "answer": "IPSWICH",
+      "clue": "Club in advanced talks to put Carlos Corberán in charge",
+      "topic": "sports",
+      "source": {
+        "title": "Ipswich in advanced talks with Carlos Corberán over becoming head coach",
+        "url": "https://www.theguardian.com/football/2026/dec/28/ipswich-carlos-corberan-advanced-talks-head-coach",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "TAJANI",
+      "clue": "Politician who told a public broadcaster Americans should leave Cuba alone",
+      "topic": "current_affairs",
+      "source": {
+        "title": "US launches ‘precision strike’ against Cuba, Trump says",
+        "url": "https://www.theguardian.com/world/2026/dec/28/cuba-attack-trump-administration",
+        "published_date": "2026-12-28"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "BRAZIL"
+        },
+        {
+          "word": "2D",
+          "guess": "DOLPHINS"
+        },
+        {
+          "word": "6A",
+          "guess": "IPSWICH"
+        },
+        {
+          "word": "1D",
+          "guess": "BITCOIN"
+        },
+        {
+          "word": "4D",
+          "guess": "JOBS"
+        },
+        {
+          "word": "5D",
+          "guess": "GHIBLI"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "BRAZIL"
+        },
+        {
+          "word": "2D",
+          "guess": "DOLPHINS"
+        },
+        {
+          "word": "5D",
+          "guess": "GHIBLI"
+        },
+        {
+          "word": "6A",
+          "guess": "IPSWICH"
+        },
+        {
+          "word": "1D",
+          "guess": "BITCOIN"
+        },
+        {
+          "word": "4D",
+          "guess": "JOBS"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "BRAZIL"
+        },
+        {
+          "word": "1D",
+          "guess": "BITCOIN"
+        },
+        {
+          "word": "6A",
+          "guess": "IPSWICH"
+        },
+        {
+          "word": "2D",
+          "guess": "DOLPHINS"
+        },
+        {
+          "word": "4D",
+          "guess": "JOBS"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

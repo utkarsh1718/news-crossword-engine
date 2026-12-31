@@ -1,0 +1,240 @@
+{
+  "puzzle_id": "round-1",
+  "news_date": "2026-12-26",
+  "grid": [
+    "BLOBBY###",
+    "###I###H#",
+    "#B#NASDAQ",
+    "#A#G#T#R#",
+    "#V#E#A#J#",
+    "#U###M#O#",
+    "AMODEI###",
+    "#A###N###",
+    "##ALCARAZ"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "BLOBBY",
+      "clue": "Extra judge squeezing onto The Masked Singer's Christmas special panel",
+      "topic": "entertainment",
+      "source": {
+        "title": "Boxing Day TV: David Suchet stars in the fun Ludwig Christmas special",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/boxing-day-tv-david-suchet-stars-in-the-fun-ludwig-christmas-special",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "BINGE",
+      "clue": "What the ultimate slobbing-out guide says to do with 40 picks",
+      "topic": "entertainment",
+      "source": {
+        "title": "The ultimate slobbing-out guide: 40 old and new films and TV shows to binge on",
+        "url": "https://www.theguardian.com/film/2026/dec/26/films-tv-for-christmas-holiday-best-2026-family-favourites-classics",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 8,
+      "answer": "HARJO",
+      "clue": "He may have gone starrier and mainstream in reply to awards snubs",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Lowdown review – can someone please shower Ethan Hawke with all the awards?",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/the-lowdown-review-can-someone-please-shower-ethan-hawke-with-all-the-awards",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "BAVUMA",
+      "clue": "Whose defiance couldn't stop England seizing the second Test upper hand?",
+      "topic": "sports",
+      "source": {
+        "title": "England seize upper hand against South Africa in second Test despite Bavuma defiance",
+        "url": "https://www.theguardian.com/sport/2026/dec/26/england-seize-upper-hand-against-south-africa-in-second-test-despite-bavuma-defiance",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 3,
+      "col": 4,
+      "answer": "NASDAQ",
+      "clue": "As the AI bubble deflates, it's been jagged downhill since October",
+      "topic": "current_affairs",
+      "source": {
+        "title": "From AI crash to El Niño: five threats to the global economy in 2027",
+        "url": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 3,
+      "col": 6,
+      "answer": "STAMINA",
+      "clue": "Staying power Lulamba shouldn't lack in a Gold Cup bid",
+      "topic": "sports",
+      "source": {
+        "title": "Lulamba makes serious Gold Cup statement with outstanding King George win",
+        "url": "https://www.theguardian.com/sport/2026/dec/26/lulamba-serious-gold-cup-statement-outstanding-king-george-vi-chase-win-horse-racing-tips",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "AMODEI",
+      "clue": "His hoped-for AI 'renaissance of democracy' leaves the public unconvinced",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Western public opinion towards AI defined by distrust, survey finds",
+        "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "ALCARAZ",
+      "clue": "Like Kieran Trippier, he's been spotted downing pickle juice for cramp",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Pass the brine! Pickle juice drinks prove popular this Christmas",
+        "url": "https://www.theguardian.com/business/2026/dec/26/pickle-juice-brine-soft-drinks-christmas",
+        "published_date": "2026-12-26"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "BAVUMA"
+        },
+        {
+          "word": "2D",
+          "guess": "BINGE"
+        },
+        {
+          "word": "6D",
+          "guess": "STAMINA"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": "NASDAD"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "BLOBBY"
+        },
+        {
+          "word": "2D",
+          "guess": "BINGE"
+        },
+        {
+          "word": "4D",
+          "guess": "BAVUMA"
+        },
+        {
+          "word": "3D",
+          "guess": "HAWKE"
+        },
+        {
+          "word": "6D",
+          "guess": "STAMINA"
+        },
+        {
+          "word": "5A",
+          "guess": "NASADA"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": "ALKATER"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "BAVUMA"
+        },
+        {
+          "word": "8A",
+          "guess": "ALCARAZ"
+        },
+        {
+          "word": "2D",
+          "guess": "BINGE"
+        },
+        {
+          "word": "5A",
+          "guess": "NASDAQ"
+        },
+        {
+          "word": "6D",
+          "guess": "STAMINA"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

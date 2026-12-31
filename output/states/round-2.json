@@ -1,0 +1,85 @@
+{
+  "round": 2,
+  "stats": {
+    "headline/own": {
+      "sports_fan": [
+        1.85,
+        1.85
+      ],
+      "entertainment_fan": [
+        1.85,
+        1.85
+      ],
+      "current_affairs_fan": [
+        3,
+        3
+      ]
+    },
+    "defined/own": {
+      "sports_fan": [
+        1.85,
+        1.85
+      ]
+    },
+    "story/other": {
+      "sports_fan": [
+        0.0,
+        2.7
+      ],
+      "current_affairs_fan": [
+        0.0,
+        2.7
+      ]
+    },
+    "detail/other": {
+      "sports_fan": [
+        0.0,
+        1.85
+      ],
+      "entertainment_fan": [
+        0.0,
+        3.55
+      ]
+    },
+    "headline/other": {
+      "sports_fan": [
+        4.85,
+        4.85
+      ],
+      "entertainment_fan": [
+        4.85,
+        4.85
+      ],
+      "current_affairs_fan": [
+        3.7,
+        3.7
+      ]
+    },
+    "defined/other": {
+      "entertainment_fan": [
+        1.85,
+        1.85
+      ],
+      "current_affairs_fan": [
+        1.85,
+        1.85
+      ]
+    },
+    "story/own": {
+      "entertainment_fan": [
+        0.85,
+        2.7
+      ]
+    },
+    "detail/own": {
+      "current_affairs_fan": [
+        2.7,
+        3.55
+      ]
+    }
+  },
+  "rules": [
+    "[all] State the answer's kind and field, such as job or type of thing, without adding a description that identifies it without the news.",
+    "[headline] Hinge the clue on a story-specific fact. If stock phrases or general knowledge still suggest the answer without the news, rewrite it."
+  ]
+}

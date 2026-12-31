@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "round-5",
+  "news_date": "2026-12-30",
+  "grid": [
+    "#########",
+    "#T###R###",
+    "#E##BOTS#",
+    "#S###B###",
+    "CLEAVER#R",
+    "#A##E###A",
+    "##BURNHAM",
+    "####M###A",
+    "DALLAS##N"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 2,
+      "col": 2,
+      "answer": "TESLA",
+      "clue": "Carmaker whose door handles have U.S. regulators prying into 3.7 million vehicles",
+      "topic": "current_affairs",
+      "source": {
+        "title": "U.S. regulator expands Tesla door handle probe to 3.7 million vehicles",
+        "url": "https://www.thehindu.com/sci-tech/technology/us-regulator-expands-tesla-door-handle-probe-to-37-million-vehicles/article71871211.ece",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 6,
+      "answer": "ROBE",
+      "clue": "Chalamet's garment that left a Chinese Dune premiere hanging",
+      "topic": "entertainment",
+      "source": {
+        "title": "Dune: Part Three to release in China on December 31 despite Dalai Lama costume controversy that led to premiere cancellation",
+        "url": "https://www.hindustantimes.com/entertainment/hollywood/dune-part-three-to-release-in-china-on-december-31-despite-dalai-lama-costume-controversy-that-led-to-premiere-cancellation-101798631412358.html",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 5,
+      "answer": "BOTS",
+      "clue": "Tireless online posters that could be marshalled to spread tailored lies",
+      "topic": "current_affairs",
+      "source": {
+        "title": "AI agents could be tasked with running disinformation drives, experts warn",
+        "url": "https://www.theguardian.com/technology/2026/dec/30/ai-agents-artificial-intelligence-automated-disinformation",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "CLEAVER",
+      "clue": "Butcher's blade Fan Changyu takes when following her husband to war",
+      "topic": "entertainment",
+      "source": {
+        "title": "C-Dramas of 2026: From ‘Pursuit of Jade’ to ‘The Early Spring’, the year India pressed play",
+        "url": "https://www.thehindu.com/entertainment/c-dramas-of-2026-top-c-dramas-the-pursuit-of-jade-the-early-spring-the-lament-of-autumn/article71871802.ece",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 5,
+      "answer": "VERMA",
+      "clue": "Asia Cup's top scorer Shafali: V, then MARE shuffled",
+      "topic": "sports",
+      "source": {
+        "title": "Women’s cricket in 2026: Triumph, transition and trailblazing performances",
+        "url": "https://www.thehindu.com/sport/cricket/womens-cricket-in-2026-triumph-transition-and-trailblazing-performances/article71863842.ece",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 9,
+      "answer": "RAMAN",
+      "clue": "Veena-fascinated Nobel winner: swap the E in RAMEN for A",
+      "topic": "entertainment",
+      "source": {
+        "title": "What gives the veena its distinctive tone?",
+        "url": "https://www.thehindu.com/entertainment/music/veena-making-craftsmanship-science-behind-its-sound/article71864170.ece",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 3,
+      "answer": "BURNHAM",
+      "clue": "Leader pulling punches over Trump's Cuba strikes: scorch, then add overactor",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Burnham avoids risk of retaliation by pulling punches over Trump’s Cuba strikes",
+        "url": "https://www.theguardian.com/politics/2026/dec/29/andy-burnham-avoids-risk-of-retaliation-by-pulling-punches-over-trumps-cuba-strikes-",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "DALLAS",
+      "clue": "City lending its name to five-win 'America's Team'",
+      "topic": "sports",
+      "source": {
+        "title": "Who is to blame for the Cowboys’ disastrous season? All roads lead to Jerry Jones",
+        "url": "https://www.theguardian.com/sport/2026/dec/30/dallas-cowboys-disaster-season-blame-jerry-jones-dak-prescott",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "TESLA"
+        },
+        {
+          "word": "7A",
+          "guess": "BURNHAM"
+        },
+        {
+          "word": "8A",
+          "guess": "DALLAS"
+        },
+        {
+          "word": "6D",
+          "guess": "RAMAN"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "TESLA"
+        },
+        {
+          "word": "2D",
+          "guess": "ROBE"
+        },
+        {
+          "word": "7A",
+          "guess": "BURNHAM"
+        },
+        {
+          "word": "8A",
+          "guess": "DALLAS"
+        },
+        {
+          "word": "5D",
+          "guess": "VERMA"
+        },
+        {
+          "word": "6D",
+          "guess": "RAMAN"
+        },
+        {
+          "word": "3A",
+          "guess": "BOTS"
+        },
+        {
+          "word": "4A",
+          "guess": "CLEAVER"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "TESLA"
+        },
+        {
+          "word": "8A",
+          "guess": "DALLAS"
+        },
+        {
+          "word": "7A",
+          "guess": "BURNHAM"
+        },
+        {
+          "word": "3A",
+          "guess": "BOTS"
+        },
+        {
+          "word": "6D",
+          "guess": "RAMAN"
+        },
+        {
+          "word": "5D",
+          "guess": "VERMA"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

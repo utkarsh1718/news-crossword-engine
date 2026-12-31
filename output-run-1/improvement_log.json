@@ -1,0 +1,270 @@
+[
+  {
+    "round": 1,
+    "news_date": "2026-12-26",
+    "words_solved": {
+      "sports_fan": 6,
+      "entertainment_fan": 7,
+      "current_affairs_fan": 5
+    },
+    "personas_on_target": 2,
+    "words_off_target": 1,
+    "chance_on_target_before_play": {
+      "sports_fan": 0.33,
+      "entertainment_fan": 0.33,
+      "current_affairs_fan": 0.33
+    },
+    "clue_mix_used": {
+      "current_affairs/headline/tricky": 1,
+      "current_affairs/lead/tricky": 1,
+      "entertainment/deep/plain": 1,
+      "entertainment/headline/plain": 1,
+      "entertainment/lead/plain": 1,
+      "entertainment/lead/tricky": 1,
+      "sports/deep/plain": 1,
+      "sports/deep/tricky": 1
+    },
+    "creator_changed": {
+      "solve_rates_updated": {
+        "deep/plain/other": "unknown -> 3/4",
+        "deep/plain/own": "unknown -> 2/2",
+        "deep/tricky/other": "unknown -> 0/2",
+        "deep/tricky/own": "unknown -> 1/1",
+        "headline/plain/other": "unknown -> 2/2",
+        "headline/plain/own": "unknown -> 1/1",
+        "headline/tricky/other": "unknown -> 2/2",
+        "headline/tricky/own": "unknown -> 1/1",
+        "lead/plain/other": "unknown -> 2/2",
+        "lead/plain/own": "unknown -> 1/1",
+        "lead/tricky/other": "unknown -> 2/4",
+        "lead/tricky/own": "unknown -> 1/2"
+      },
+      "rulebook": [
+        "Added rule: Pair any specialist reference with a plain description of the answer's meaning or role, so non-followers can reason towards it."
+      ],
+      "clue_mix_it_now_prefers": {
+        "current_affairs/deep/tricky": 1,
+        "current_affairs/headline/tricky": 3,
+        "entertainment/deep/tricky": 1,
+        "entertainment/lead/plain": 1,
+        "sports/deep/plain": 2
+      }
+    },
+    "diagnosis": "The clear misses (1D, 2D, 3D) came from clues that leaned on specialist references and gave outsiders little else to reason from. Scores were on or near target, and one round is thin evidence, so one light edit is enough.",
+    "rulebook_after": [
+      "Pair any specialist reference with a plain description of the answer's meaning or role, so non-followers can reason towards it."
+    ]
+  },
+  {
+    "round": 2,
+    "news_date": "2026-12-27",
+    "words_solved": {
+      "sports_fan": 8,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 7
+    },
+    "personas_on_target": 1,
+    "words_off_target": 3,
+    "chance_on_target_before_play": {
+      "sports_fan": 0.58,
+      "entertainment_fan": 0.61,
+      "current_affairs_fan": 0.62
+    },
+    "clue_mix_used": {
+      "current_affairs/headline/tricky": 1,
+      "current_affairs/lead/tricky": 1,
+      "entertainment/deep/plain": 2,
+      "entertainment/headline/plain": 1,
+      "entertainment/lead/plain": 1,
+      "sports/deep/plain": 1,
+      "sports/deep/tricky": 1
+    },
+    "creator_changed": {
+      "solve_rates_updated": {
+        "deep/plain/other": "3/4 -> 7/10",
+        "deep/plain/own": "2/2 -> 4/5",
+        "deep/tricky/other": "0/2 -> 2/4",
+        "deep/tricky/own": "1/1 -> 2/2",
+        "headline/plain/other": "2/2 -> 4/4",
+        "headline/plain/own": "1/1 -> 2/2",
+        "headline/tricky/other": "2/2 -> 4/4",
+        "headline/tricky/own": "1/1 -> 2/2",
+        "lead/plain/other": "2/2 -> 4/4",
+        "lead/plain/own": "1/1 -> 2/2",
+        "lead/tricky/other": "2/4 -> 4/6",
+        "lead/tricky/own": "1/2 -> 2/3"
+      },
+      "rulebook": [
+        "Added rule: When the answer is a name mainly followers know, add a non-specialist route to it, such as wordplay on its letters or sound.",
+        "Added rule: For familiar answers, avoid giveaway definitions or stock phrases; clue a less obvious property or second sense that remains fair."
+      ],
+      "clue_mix_it_now_prefers": {
+        "current_affairs/deep/tricky": 2,
+        "current_affairs/headline/tricky": 2,
+        "entertainment/deep/tricky": 1,
+        "entertainment/headline/plain": 1,
+        "sports/deep/tricky": 1,
+        "sports/lead/tricky": 1
+      }
+    },
+    "diagnosis": "Most clues were too easy: several were solved by everyone, apparently from the plain definition or a fill-in-the-blank phrase. The one clear stumper, 2D, needed a follower's knowledge of a name, and its added specialist detail gave non-followers no way in.",
+    "rulebook_after": [
+      "Pair any specialist reference with a plain description of the answer's meaning or role, so non-followers can reason towards it.",
+      "When the answer is a name mainly followers know, add a non-specialist route to it, such as wordplay on its letters or sound.",
+      "For familiar answers, avoid giveaway definitions or stock phrases; clue a less obvious property or second sense that remains fair."
+    ]
+  },
+  {
+    "round": 3,
+    "news_date": "2026-12-28",
+    "words_solved": {
+      "sports_fan": 5,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 6
+    },
+    "personas_on_target": 3,
+    "words_off_target": 0,
+    "chance_on_target_before_play": {
+      "sports_fan": 0.6,
+      "entertainment_fan": 0.59,
+      "current_affairs_fan": 0.59
+    },
+    "clue_mix_used": {
+      "current_affairs/deep/tricky": 2,
+      "current_affairs/headline/tricky": 1,
+      "entertainment/deep/tricky": 1,
+      "entertainment/headline/plain": 1,
+      "entertainment/lead/plain": 1,
+      "sports/deep/tricky": 1,
+      "sports/lead/tricky": 1
+    },
+    "creator_changed": {
+      "solve_rates_updated": {
+        "deep/tricky/other": "2/4 -> 4/12",
+        "deep/tricky/own": "2/2 -> 5/6",
+        "headline/plain/other": "4/4 -> 6/6",
+        "headline/plain/own": "2/2 -> 3/3",
+        "headline/tricky/other": "4/4 -> 6/6",
+        "headline/tricky/own": "2/2 -> 3/3",
+        "lead/plain/other": "4/4 -> 5/6",
+        "lead/plain/own": "2/2 -> 3/3",
+        "lead/tricky/other": "4/6 -> 6/8",
+        "lead/tricky/own": "2/3 -> 3/4"
+      },
+      "rulebook": [
+        "No rule change"
+      ],
+      "clue_mix_it_now_prefers": {
+        "current_affairs/deep/tricky": 1,
+        "current_affairs/headline/tricky": 3,
+        "entertainment/deep/tricky": 1,
+        "entertainment/headline/plain": 1,
+        "sports/deep/tricky": 2
+      }
+    },
+    "diagnosis": "All three fans landed in the 5–6 target, and the misses were all on deep-knowledge clues (1A, 2D, 8A). One round isn't enough evidence that a rule is failing, so I suggest no edit, but watch whether decorative specialist detail, as in 8A, keeps obscuring the plain definition.",
+    "rulebook_after": [
+      "Pair any specialist reference with a plain description of the answer's meaning or role, so non-followers can reason towards it.",
+      "When the answer is a name mainly followers know, add a non-specialist route to it, such as wordplay on its letters or sound.",
+      "For familiar answers, avoid giveaway definitions or stock phrases; clue a less obvious property or second sense that remains fair."
+    ]
+  },
+  {
+    "round": 4,
+    "news_date": "2026-12-29",
+    "words_solved": {
+      "sports_fan": 8,
+      "entertainment_fan": 7,
+      "current_affairs_fan": 8
+    },
+    "personas_on_target": 0,
+    "words_off_target": 5,
+    "chance_on_target_before_play": {
+      "sports_fan": 0.74,
+      "entertainment_fan": 0.64,
+      "current_affairs_fan": 0.62
+    },
+    "clue_mix_used": {
+      "current_affairs/deep/tricky": 1,
+      "current_affairs/headline/tricky": 3,
+      "entertainment/deep/tricky": 1,
+      "entertainment/headline/plain": 1,
+      "sports/deep/tricky": 2
+    },
+    "creator_changed": {
+      "solve_rates_updated": {
+        "deep/tricky/other": "4/12 -> 12/20",
+        "deep/tricky/own": "5/6 -> 8/10",
+        "headline/plain/other": "6/6 -> 8/8",
+        "headline/plain/own": "3/3 -> 4/4",
+        "headline/tricky/other": "6/6 -> 12/12",
+        "headline/tricky/own": "3/3 -> 6/6"
+      },
+      "rulebook": [
+        "Replaced rule: Pair any specialist reference with a plain description of the answer's meaning or role, so non-followers can reason towards it. -> Pair specialist references with one broad meaning or role that permits reasoning, without adding further details that single out the answer.",
+        "Replaced rule: When the answer is a name mainly followers know, add a non-specialist route to it, such as wordplay on its letters or sound. -> For names mainly followers know, add one non-specialist letter or sound route, stating precisely and literally how the wordplay works."
+      ],
+      "clue_mix_it_now_prefers": {
+        "current_affairs/headline/tricky": 2,
+        "current_affairs/lead/tricky": 1,
+        "entertainment/deep/tricky": 3,
+        "sports/deep/tricky": 1,
+        "sports/lead/tricky": 1
+      }
+    },
+    "diagnosis": "The puzzle was too easy (8, 7 and 8 solved against a target of 5 or 6), largely because clues stack identifying details that single out the answer. The only miss, 5A, may stem from loose letter wordplay (\"from Z to A\" can suggest reversal or reverse-alphabet order), though one blank is weak evidence.",
+    "rulebook_after": [
+      "Pair specialist references with one broad meaning or role that permits reasoning, without adding further details that single out the answer.",
+      "For names mainly followers know, add one non-specialist letter or sound route, stating precisely and literally how the wordplay works.",
+      "For familiar answers, avoid giveaway definitions or stock phrases; clue a less obvious property or second sense that remains fair."
+    ]
+  },
+  {
+    "round": 5,
+    "news_date": "2026-12-30",
+    "words_solved": {
+      "sports_fan": 4,
+      "entertainment_fan": 8,
+      "current_affairs_fan": 6
+    },
+    "personas_on_target": 1,
+    "words_off_target": 3,
+    "chance_on_target_before_play": {
+      "sports_fan": 0.61,
+      "entertainment_fan": 0.62,
+      "current_affairs_fan": 0.56
+    },
+    "clue_mix_used": {
+      "current_affairs/headline/tricky": 2,
+      "current_affairs/lead/tricky": 1,
+      "entertainment/deep/tricky": 3,
+      "sports/deep/tricky": 1,
+      "sports/lead/tricky": 1
+    },
+    "creator_changed": {
+      "solve_rates_updated": {
+        "deep/tricky/other": "12/20 -> 16/28",
+        "deep/tricky/own": "8/10 -> 11/13",
+        "headline/tricky/other": "12/12 -> 16/16",
+        "headline/tricky/own": "6/6 -> 8/8",
+        "lead/tricky/other": "6/8 -> 9/12",
+        "lead/tricky/own": "3/4 -> 5/6"
+      },
+      "rulebook": [
+        "Replaced rule: Pair specialist references with one broad meaning or role that permits reasoning, without adding further details that single out the answer. -> Pair specialist references with a plain definition or function, specific enough that non-followers can narrow same-length candidates without knowing the reference."
+      ],
+      "clue_mix_it_now_prefers": {
+        "current_affairs/deep/tricky": 1,
+        "current_affairs/headline/tricky": 1,
+        "entertainment/deep/tricky": 3,
+        "sports/deep/tricky": 3
+      }
+    },
+    "diagnosis": "The misses cluster on specialist-framed clues. In 2D the only general foothold was a broad category that several same-length words fit, so non-followers could not narrow it down; 4A is weaker evidence, since its definition was already fairly specific.",
+    "rulebook_after": [
+      "Pair specialist references with a plain definition or function, specific enough that non-followers can narrow same-length candidates without knowing the reference.",
+      "For names mainly followers know, add one non-specialist letter or sound route, stating precisely and literally how the wordplay works.",
+      "For familiar answers, avoid giveaway definitions or stock phrases; clue a less obvious property or second sense that remains fair."
+    ]
+  }
+]

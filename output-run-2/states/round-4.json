@@ -1,0 +1,138 @@
+{
+  "round": 4,
+  "stats": {
+    "headline/plain/other": {
+      "sports_fan": [
+        4,
+        4
+      ],
+      "current_affairs_fan": [
+        4,
+        4
+      ]
+    },
+    "headline/tricky/other": {
+      "sports_fan": [
+        6,
+        6
+      ],
+      "entertainment_fan": [
+        6,
+        6
+      ]
+    },
+    "lead/plain/other": {
+      "sports_fan": [
+        3,
+        3
+      ],
+      "current_affairs_fan": [
+        2,
+        3
+      ]
+    },
+    "lead/tricky/other": {
+      "sports_fan": [
+        2,
+        3
+      ],
+      "entertainment_fan": [
+        3,
+        3
+      ],
+      "current_affairs_fan": [
+        1,
+        2
+      ]
+    },
+    "deep/plain/other": {
+      "sports_fan": [
+        2,
+        3
+      ],
+      "entertainment_fan": [
+        1,
+        2
+      ],
+      "current_affairs_fan": [
+        4,
+        5
+      ]
+    },
+    "deep/plain/own": {
+      "sports_fan": [
+        2,
+        2
+      ],
+      "entertainment_fan": [
+        2,
+        3
+      ]
+    },
+    "deep/tricky/own": {
+      "sports_fan": [
+        5,
+        5
+      ],
+      "entertainment_fan": [
+        0,
+        2
+      ],
+      "current_affairs_fan": [
+        3,
+        3
+      ]
+    },
+    "headline/plain/own": {
+      "entertainment_fan": [
+        4,
+        4
+      ]
+    },
+    "lead/plain/own": {
+      "entertainment_fan": [
+        3,
+        3
+      ]
+    },
+    "lead/tricky/own": {
+      "entertainment_fan": [
+        1,
+        1
+      ],
+      "current_affairs_fan": [
+        1,
+        2
+      ],
+      "sports_fan": [
+        1,
+        1
+      ]
+    },
+    "deep/tricky/other": {
+      "entertainment_fan": [
+        5,
+        8
+      ],
+      "current_affairs_fan": [
+        5,
+        7
+      ],
+      "sports_fan": [
+        2,
+        5
+      ]
+    },
+    "headline/tricky/own": {
+      "current_affairs_fan": [
+        6,
+        6
+      ]
+    }
+  },
+  "rules": [
+    "Pair specialist references with one broad meaning or role that permits reasoning, without adding further details that single out the answer.",
+    "For names mainly followers know, add one non-specialist letter or sound route, stating precisely and literally how the wordplay works.",
+    "For familiar answers, avoid giveaway definitions or stock phrases; clue a less obvious property or second sense that remains fair."
+  ]
+}

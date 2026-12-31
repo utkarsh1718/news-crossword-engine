@@ -1,0 +1,81 @@
+{
+  "round": 1,
+  "stats": {
+    "headline/own": {
+      "sports_fan": [
+        1,
+        1
+      ],
+      "entertainment_fan": [
+        1,
+        1
+      ]
+    },
+    "defined/own": {
+      "sports_fan": [
+        1,
+        1
+      ]
+    },
+    "story/other": {
+      "sports_fan": [
+        0,
+        2
+      ],
+      "current_affairs_fan": [
+        0,
+        2
+      ]
+    },
+    "detail/other": {
+      "sports_fan": [
+        0,
+        1
+      ],
+      "entertainment_fan": [
+        0,
+        3
+      ]
+    },
+    "headline/other": {
+      "sports_fan": [
+        1,
+        1
+      ],
+      "entertainment_fan": [
+        1,
+        1
+      ],
+      "current_affairs_fan": [
+        2,
+        2
+      ]
+    },
+    "defined/other": {
+      "entertainment_fan": [
+        1,
+        1
+      ],
+      "current_affairs_fan": [
+        1,
+        1
+      ]
+    },
+    "story/own": {
+      "entertainment_fan": [
+        1,
+        2
+      ]
+    },
+    "detail/own": {
+      "current_affairs_fan": [
+        2,
+        3
+      ]
+    }
+  },
+  "rules": [
+    "[all] State the answer's kind and field, such as job or type of thing, without adding a description that identifies it without the news.",
+    "[headline] Remove synonyms and everyday phrasing that give the answer away; solvers should need the headlined story to reach it."
+  ]
+}

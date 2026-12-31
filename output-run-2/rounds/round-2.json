@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-2",
+  "news_date": "2026-12-27",
+  "grid": [
+    "R#MACBOOK",
+    "O#####P##",
+    "L##C##R##",
+    "FIGHTLAND",
+    "E##E##H#O",
+    "###L####K",
+    "#MIST###U",
+    "###E#####",
+    "##BAVUMA#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "ROLFE",
+      "clue": "Nats chief refusing to quit over September's air traffic chaos",
+      "topic": "current_affairs",
+      "source": {
+        "title": "UK air traffic control boss: ‘99.9% of the time it doesn’t go wrong’",
+        "url": "https://www.theguardian.com/world/2026/dec/27/uk-air-traffic-control-nats-bosscalls-to-quit-martin-rolfe-caa",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "MACBOOK",
+      "clue": "It joins Oura Ring 5 among a tech editor's standout gadgets",
+      "topic": "current_affairs",
+      "source": {
+        "title": "MacBook Neo and Oura Ring 5: standout gadgets of 2026, as tested by our consumer tech editor",
+        "url": "https://www.theguardian.com/technology/2026/dec/27/best-gadgets-2026-apple-macbook-neo-oura-ring-5",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "OPRAH",
+      "clue": "Talk-show queen who clung to Andrew Scott after watching Aids-era drama",
+      "topic": "entertainment",
+      "source": {
+        "title": "Sex, drugs and million-dollar deals: is this LGBTQ+ cinema’s biggest year yet?",
+        "url": "https://www.theguardian.com/film/2026/dec/27/lgbtq-queer-cinema-film",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 4,
+      "answer": "CHELSEA",
+      "clue": "They beat Coventry, but their hat-trick hero got hurt again",
+      "topic": "sports",
+      "source": {
+        "title": "João Pedro hits hat-trick but succumbs to injury again as Chelsea beat Coventry",
+        "url": "https://www.theguardian.com/football/2026/dec/27/coventry-chelsea-premier-league-match-report",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "FIGHTLAND",
+      "clue": "50 Cent-backed revenge slog that ended up among the year's TV letdowns",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘The ick to end all icks!’ It’s the TV letdowns of the year",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/27/tv-letdowns-flops-2026",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "DOKU",
+      "clue": "He earned City's Newcastle win after yet another Donnarumma howler",
+      "topic": "sports",
+      "source": {
+        "title": "Doku earns Manchester City win at Newcastle after another Donnarumma howler",
+        "url": "https://www.theguardian.com/football/2026/dec/26/newcastle-manchester-city-premier-league-match-report",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "MIST",
+      "clue": "What came over Sale as Gloucester roared into the top four?",
+      "topic": "sports",
+      "source": {
+        "title": "Gloucester roar into Prem top four after red mist descends on Sale",
+        "url": "https://www.theguardian.com/sport/2026/dec/26/sale-gloucester-prem-rugby-union-match-report",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "BAVUMA",
+      "clue": "He dug in with Bedingham to frustrate England on day two",
+      "topic": "sports",
+      "source": {
+        "title": "Gus Atkinson rescues England with bat in second Test before South Africa dig in",
+        "url": "https://www.theguardian.com/sport/2026/dec/27/south-africa-england-second-test-day-two-match-report-cricket",
+        "published_date": "2026-12-27"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "DOKU"
+        },
+        {
+          "word": "8A",
+          "guess": "BAVUMA"
+        },
+        {
+          "word": "4D",
+          "guess": "CHELSEA"
+        },
+        {
+          "word": "7A",
+          "guess": "MIST"
+        },
+        {
+          "word": "2A",
+          "guess": "MACBOOK"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "OPRAH"
+        },
+        {
+          "word": "6D",
+          "guess": "DOKU"
+        },
+        {
+          "word": "4D",
+          "guess": "CHELSEA"
+        },
+        {
+          "word": "5A",
+          "guess": "FIGHTLAND"
+        },
+        {
+          "word": "7A",
+          "guess": "MIST"
+        },
+        {
+          "word": "2A",
+          "guess": "MACBOOK"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": "BARTON"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "ROLFE"
+        },
+        {
+          "word": "2A",
+          "guess": "MACBOOK"
+        },
+        {
+          "word": "6D",
+          "guess": "DOKU"
+        },
+        {
+          "word": "4D",
+          "guess": "CHELSEA"
+        },
+        {
+          "word": "7A",
+          "guess": "MIST"
+        },
+        {
+          "word": "3D",
+          "guess": "OPRAH"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": "BADING"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

@@ -1,0 +1,241 @@
+[
+  {
+    "round": 1,
+    "news_date": "2026-12-26",
+    "words_solved": {
+      "sports_fan": 3,
+      "entertainment_fan": 4,
+      "current_affairs_fan": 5
+    },
+    "personas_on_target": 1,
+    "words_off_target": 3,
+    "chance_on_target_before_play": {
+      "sports_fan": 0.33,
+      "entertainment_fan": 0.33,
+      "current_affairs_fan": 0.33
+    },
+    "clue_mix_used": {
+      "current_affairs/detail": 3,
+      "entertainment/headline": 1,
+      "entertainment/story": 2,
+      "sports/defined": 1,
+      "sports/headline": 1
+    },
+    "creator_changed": {
+      "solve_rates_updated": {
+        "defined/other": "unknown -> 100%",
+        "defined/own": "unknown -> 100%",
+        "detail/other": "unknown -> 0%",
+        "detail/own": "unknown -> 67%",
+        "headline/other": "unknown -> 100%",
+        "headline/own": "unknown -> 100%",
+        "story/other": "unknown -> 0%",
+        "story/own": "unknown -> 50%"
+      },
+      "rulebook": [
+        "Added rule: [all] State the answer's kind and field, such as job or type of thing, without adding a description that identifies it without the news.",
+        "Added rule: [headline] Remove synonyms and everyday phrasing that give the answer away; solvers should need the headlined story to reach it."
+      ],
+      "clue_mix_it_now_prefers": {
+        "current_affairs/detail": 1,
+        "current_affairs/headline": 1,
+        "entertainment/detail": 1,
+        "entertainment/headline": 2,
+        "sports/detail": 1,
+        "sports/headline": 2
+      }
+    },
+    "diagnosis": "3D (0/3, with HAWKE guessed) and 7A (no solves) gave too little about who was wanted to narrow the field, and 5A and 8A also never said what kind of answer to find. 2D went 3/3 against 50% expected, probably because 'slobbing-out' plus '40 picks' points to BINGE without the headline story.",
+    "rulebook_after": [
+      "[all] State the answer's kind and field, such as job or type of thing, without adding a description that identifies it without the news.",
+      "[headline] Remove synonyms and everyday phrasing that give the answer away; solvers should need the headlined story to reach it."
+    ]
+  },
+  {
+    "round": 2,
+    "news_date": "2026-12-27",
+    "words_solved": {
+      "sports_fan": 6,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 7
+    },
+    "personas_on_target": 2,
+    "words_off_target": 1,
+    "chance_on_target_before_play": {
+      "sports_fan": 0.72,
+      "entertainment_fan": 0.65,
+      "current_affairs_fan": 0.63
+    },
+    "clue_mix_used": {
+      "current_affairs/detail": 1,
+      "current_affairs/headline": 3,
+      "entertainment/headline": 1,
+      "entertainment/story": 1,
+      "sports/defined": 1,
+      "sports/headline": 1
+    },
+    "creator_changed": {
+      "solve_rates_updated": {
+        "detail/own": "67% -> 76%",
+        "story/own": "50% -> 31%"
+      },
+      "rulebook": [
+        "Replaced rule: [headline] Remove synonyms and everyday phrasing that give the answer away; solvers should need the headlined story to reach it. -> [headline] Hinge the clue on a story-specific fact. If stock phrases or general knowledge still suggest the answer without the news, rewrite it."
+      ],
+      "clue_mix_it_now_prefers": {
+        "current_affairs/detail": 1,
+        "current_affairs/headline": 3,
+        "entertainment/headline": 1,
+        "entertainment/story": 1,
+        "sports/headline": 1,
+        "sports/story": 1
+      }
+    },
+    "diagnosis": "The biggest miss, 8A (50% expected, unsolved), is one result and too weak to act on. The headline clues 3D, 5D and 6A were solved by all three fans, apparently from everyday phrasing or general knowledge (\"left... fuming\", \"___ radio\", bathing culture), so they don't test the story even though high chances predicted the solves.",
+    "rulebook_after": [
+      "[all] State the answer's kind and field, such as job or type of thing, without adding a description that identifies it without the news.",
+      "[headline] Hinge the clue on a story-specific fact. If stock phrases or general knowledge still suggest the answer without the news, rewrite it."
+    ]
+  },
+  {
+    "round": 3,
+    "news_date": "2026-12-28",
+    "words_solved": {
+      "sports_fan": 6,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 5
+    },
+    "personas_on_target": 3,
+    "words_off_target": 0,
+    "chance_on_target_before_play": {
+      "sports_fan": 0.86,
+      "entertainment_fan": 0.85,
+      "current_affairs_fan": 0.86
+    },
+    "clue_mix_used": {
+      "current_affairs/detail": 1,
+      "current_affairs/headline": 3,
+      "entertainment/headline": 1,
+      "entertainment/story": 1,
+      "sports/headline": 1,
+      "sports/story": 1
+    },
+    "creator_changed": {
+      "solve_rates_updated": {
+        "detail/own": "76% -> 57%",
+        "story/other": "0% -> 12%",
+        "story/own": "31% -> 40%"
+      },
+      "rulebook": [
+        "No rule change"
+      ],
+      "clue_mix_it_now_prefers": {
+        "current_affairs/detail": 1,
+        "current_affairs/headline": 3,
+        "entertainment/detail": 1,
+        "entertainment/headline": 1,
+        "sports/headline": 1,
+        "sports/story": 1
+      }
+    },
+    "diagnosis": "The only notable miss is 7A (72% for the current affairs fan, left blank): 'Politician' gives no country or office, though rule 1 already asks for a field, and one blank is weak evidence. The other results are broadly as expected, including the single 7% solve on 5D, so no rule change is justified yet.",
+    "rulebook_after": [
+      "[all] State the answer's kind and field, such as job or type of thing, without adding a description that identifies it without the news.",
+      "[headline] Hinge the clue on a story-specific fact. If stock phrases or general knowledge still suggest the answer without the news, rewrite it."
+    ]
+  },
+  {
+    "round": 4,
+    "news_date": "2026-12-29",
+    "words_solved": {
+      "sports_fan": 6,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 5
+    },
+    "personas_on_target": 3,
+    "words_off_target": 0,
+    "chance_on_target_before_play": {
+      "sports_fan": 0.91,
+      "entertainment_fan": 0.87,
+      "current_affairs_fan": 0.86
+    },
+    "clue_mix_used": {
+      "current_affairs/detail": 1,
+      "current_affairs/headline": 3,
+      "entertainment/detail": 1,
+      "entertainment/headline": 1,
+      "sports/headline": 1,
+      "sports/story": 1
+    },
+    "creator_changed": {
+      "solve_rates_updated": {
+        "detail/own": "57% -> 55%",
+        "story/other": "12% -> 9%",
+        "story/own": "40% -> 53%"
+      },
+      "rulebook": [
+        "No rule change"
+      ],
+      "clue_mix_it_now_prefers": {
+        "current_affairs/detail": 1,
+        "current_affairs/headline": 3,
+        "entertainment/detail": 1,
+        "entertainment/headline": 1,
+        "sports/detail": 1,
+        "sports/headline": 1
+      }
+    },
+    "diagnosis": "The largest gaps were 4D (sports fan solved at 32%), 6D (current affairs fan missed at 56%) and 5A (entertainment fan solved at 55%), all plausible single-play outcomes; headline clues matched their 96–99% forecasts. Some headline wording, such as 3A and 7A, may be guessable without the news, but these plays cannot show that and rule 2 already covers it, so no edit is justified.",
+    "rulebook_after": [
+      "[all] State the answer's kind and field, such as job or type of thing, without adding a description that identifies it without the news.",
+      "[headline] Hinge the clue on a story-specific fact. If stock phrases or general knowledge still suggest the answer without the news, rewrite it."
+    ]
+  },
+  {
+    "round": 5,
+    "news_date": "2026-12-30",
+    "words_solved": {
+      "sports_fan": 6,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 6
+    },
+    "personas_on_target": 3,
+    "words_off_target": 0,
+    "chance_on_target_before_play": {
+      "sports_fan": 0.94,
+      "entertainment_fan": 0.94,
+      "current_affairs_fan": 0.91
+    },
+    "clue_mix_used": {
+      "current_affairs/detail": 1,
+      "current_affairs/headline": 3,
+      "entertainment/detail": 1,
+      "entertainment/headline": 1,
+      "sports/detail": 1,
+      "sports/headline": 1
+    },
+    "creator_changed": {
+      "solve_rates_updated": {
+        "detail/other": "0% -> 7%",
+        "detail/own": "55% -> 46%"
+      },
+      "rulebook": [
+        "Added rule: [detail] If the answer's kind has only a few well-known members, name a broader kind so guessing and crossings cannot replace the detail."
+      ],
+      "clue_mix_it_now_prefers": {
+        "current_affairs/detail": 1,
+        "current_affairs/headline": 3,
+        "entertainment/detail": 1,
+        "entertainment/headline": 1,
+        "sports/detail": 1,
+        "sports/headline": 1
+      }
+    },
+    "diagnosis": "7A differed most (sports_fan 4% expected, solved): \"Chatbot\" allowed a general-knowledge guess (GEMINI), then a switch to CLAUDE, probably using crossings, so the detail wasn't needed. The empty results on 1D (53%) and 6A (65%) are single misses at middling odds, too weak to justify a rule, and the headline clues performed as expected.",
+    "rulebook_after": [
+      "[all] State the answer's kind and field, such as job or type of thing, without adding a description that identifies it without the news.",
+      "[headline] Hinge the clue on a story-specific fact. If stock phrases or general knowledge still suggest the answer without the news, rewrite it.",
+      "[detail] If the answer's kind has only a few well-known members, name a broader kind so guessing and crossings cannot replace the detail."
+    ]
+  }
+]

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-2",
+  "news_date": "2026-12-27",
+  "grid": [
+    "S#M######",
+    "TRAFFIC##",
+    "U#R###H##",
+    "M#E###I#C",
+    "P#S###M#A",
+    "S#C###NUN",
+    "##APPLE#N",
+    "######Y#E",
+    "#PODCASTS"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "STUMPS",
+      "clue": "Bavuma's bat snapped, but he survived until these ended the day's play",
+      "topic": "sports",
+      "source": {
+        "title": "Gus Atkinson rescues England with bat in second Test before South Africa dig in",
+        "url": "https://www.theguardian.com/sport/2026/dec/27/south-africa-england-second-test-day-two-match-report-cricket",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "MARESCA",
+      "clue": "Manchester City boss who suggested it may be time to rest Donnarumma",
+      "topic": "sports",
+      "source": {
+        "title": "Doku earns Manchester City win at Newcastle after another Donnarumma howler",
+        "url": "https://www.theguardian.com/football/2026/dec/26/newcastle-manchester-city-premier-league-match-report",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "TRAFFIC",
+      "clue": "Air ___ control, 99.9% trouble-free, according to its UK boss",
+      "topic": "current_affairs",
+      "source": {
+        "title": "UK air traffic control boss: ‘99.9% of the time it doesn’t go wrong’",
+        "url": "https://www.theguardian.com/world/2026/dec/27/uk-air-traffic-control-nats-bosscalls-to-quit-martin-rolfe-caa",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "CHIMNEYS",
+      "clue": "Smoke outlets where London's pirate radio kit is still stuffed",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘I made it look like a tree’: pirate radio buffs want urgent action to save London’s hidden transmitters",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/27/radio-buffs-call-for-urgent-action-to-save-london-hidden-transmittors",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "CANNES",
+      "clue": "French film festival whose lineup included Jordan Firstman's debut, Club Kid",
+      "topic": "entertainment",
+      "source": {
+        "title": "Sex, drugs and million-dollar deals: is this LGBTQ+ cinema’s biggest year yet?",
+        "url": "https://www.theguardian.com/film/2026/dec/27/lgbtq-queer-cinema-film",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 7,
+      "answer": "NUN",
+      "clue": "Keeley Hawes's Anna, a religious sister with a crush on a priest",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘The ick to end all icks!’ It’s the TV letdowns of the year",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/27/tv-letdowns-flops-2026",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 3,
+      "answer": "APPLE",
+      "clue": "Fruity firm that put a phone chip in its budget laptop",
+      "topic": "current_affairs",
+      "source": {
+        "title": "MacBook Neo and Oura Ring 5: standout gadgets of 2026, as tested by our consumer tech editor",
+        "url": "https://www.theguardian.com/technology/2026/dec/27/best-gadgets-2026-apple-macbook-neo-oura-ring-5",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "PODCASTS",
+      "clue": "Audio shows, 19 of which are picked for long summer drives",
+      "topic": "entertainment",
+      "source": {
+        "title": "Chats with strangers, ‘rise and grind’ AI agents and a ‘poop knife’: 19 podcasts to get you through long summer drives",
+        "url": "https://www.theguardian.com/media/2026/dec/27/chats-with-strangers-rise-and-grind-ai-agents-and-a-poop-knife-19-podcasts-to-get-you-through-long-summer-drives",
+        "published_date": "2026-12-27"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "MARESCA"
+        },
+        {
+          "word": "8A",
+          "guess": "PODCASTS"
+        },
+        {
+          "word": "1D",
+          "guess": "STUMPS"
+        },
+        {
+          "word": "3A",
+          "guess": "TRAFFIC"
+        },
+        {
+          "word": "7A",
+          "guess": "APPLE"
+        },
+        {
+          "word": "5D",
+          "guess": "CANNES"
+        },
+        {
+          "word": "4D",
+          "guess": "CHIMNEYS"
+        },
+        {
+          "word": "6A",
+          "guess": "NUN"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "TRAFFIC"
+        },
+        {
+          "word": "8A",
+          "guess": "PODCASTS"
+        },
+        {
+          "word": "1D",
+          "guess": "STUMPS"
+        },
+        {
+          "word": "5D",
+          "guess": "CANNES"
+        },
+        {
+          "word": "7A",
+          "guess": "APPLE"
+        },
+        {
+          "word": "4D",
+          "guess": "CHIMNEYS"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": "NAN"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "TRAFFIC"
+        },
+        {
+          "word": "7A",
+          "guess": "APPLE"
+        },
+        {
+          "word": "8A",
+          "guess": "PODCASTS"
+        },
+        {
+          "word": "1D",
+          "guess": "STUMPS"
+        },
+        {
+          "word": "4D",
+          "guess": "CHIMNEYS"
+        },
+        {
+          "word": "5D",
+          "guess": "CANNES"
+        },
+        {
+          "word": "6A",
+          "guess": "NUN"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

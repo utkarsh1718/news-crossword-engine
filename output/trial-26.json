@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trial",
+  "news_date": "2026-12-26",
+  "grid": [
+    "##LUMLEY#",
+    "####O####",
+    "PUPPY####",
+    "R###E##B#",
+    "E###SPURS",
+    "Q######I#",
+    "U#COLOGNE",
+    "E######E#",
+    "LUDWIG###"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "LUMLEY",
+      "clue": "Joanna who plays Felicity, Amandaland's challenging mum jetting off for Christmas",
+      "topic": "entertainment",
+      "source": {
+        "title": "Amandaland: The Ghost of Christmas Past review – a perfectly curled ribbon of festive ridiculousness",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/amandaland-the-ghost-of-christmas-past-review-a-perfectly-curled-ribbon-of-festive-ridiculousness",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "MOYES",
+      "clue": "Sadiki sank him, then the Toffees faithful rubbed salt in",
+      "topic": "sports",
+      "source": {
+        "title": "Everton fans pile misery on Moyes as Sadiki ensures Sunderland win",
+        "url": "https://www.theguardian.com/football/2026/dec/26/everton-sunderland-premier-league-match-report",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "PUPPY",
+      "clue": "Waggy youngster Nicky Henderson compares to his runaway King George winner",
+      "topic": "sports",
+      "source": {
+        "title": "Lulamba makes serious Gold Cup statement with outstanding King George win",
+        "url": "https://www.theguardian.com/sport/2026/dec/26/lulamba-serious-gold-cup-statement-outstanding-king-george-vi-chase-win-horse-racing-tips",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "PREQUEL",
+      "clue": "Call the Midwife's Sisters in Arms, set back in 1939, is one",
+      "topic": "entertainment",
+      "source": {
+        "title": "Call the Midwife: Sisters in Arms review – the TV equivalent of swapping turkey for trout",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/call-the-midwife-sisters-in-arms-review-bbc",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 8,
+      "answer": "BRINE",
+      "clue": "Salty soak we're asked to pass as pickle drinks win fans",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Pass the brine! Pickle juice drinks prove popular this Christmas",
+        "url": "https://www.theguardian.com/business/2026/dec/26/pickle-juice-brine-soft-drinks-christmas",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 5,
+      "answer": "SPURS",
+      "clue": "Tenacious side Maddison rewarded as Bournemouth's lean run went on",
+      "topic": "sports",
+      "source": {
+        "title": "Maddison rewards tenacious Spurs and extends Bournemouth’s lean run",
+        "url": "https://www.theguardian.com/football/2026/dec/26/tottenham-bournemouth-premier-league-match-report",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 3,
+      "answer": "COLOGNE",
+      "clue": "German city where a closure will end a century of Ford carmaking",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘Into the unknown’: Cologne closure to end 100 years of Ford making cars in Germany",
+        "url": "https://www.theguardian.com/business/2026/dec/26/factory-closure-ford-cologne-niehl-germany",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "LUDWIG",
+      "clue": "Beethoven's forename, and David Suchet's festive treat on Boxing Day",
+      "topic": "entertainment",
+      "source": {
+        "title": "Boxing Day TV: David Suchet stars in the fun Ludwig Christmas special",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/boxing-day-tv-david-suchet-stars-in-the-fun-ludwig-christmas-special",
+        "published_date": "2026-12-26"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "SPURS"
+        },
+        {
+          "word": "6A",
+          "guess": "COLOGNE"
+        },
+        {
+          "word": "7A",
+          "guess": "LUDWIG"
+        },
+        {
+          "word": "2D",
+          "guess": "MOYES"
+        },
+        {
+          "word": "4D",
+          "guess": "BRINE"
+        },
+        {
+          "word": "1A",
+          "guess": "LUMLEY"
+        },
+        {
+          "word": "3A",
+          "guess": "HORSY"
+        },
+        {
+          "word": "3D",
+          "guess": "SPECIAL"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "MOYES"
+        },
+        {
+          "word": "4D",
+          "guess": "BRINE"
+        },
+        {
+          "word": "5A",
+          "guess": "SPURS"
+        },
+        {
+          "word": "6A",
+          "guess": "COLOGNE"
+        },
+        {
+          "word": "7A",
+          "guess": "LUDWIG"
+        },
+        {
+          "word": "3D",
+          "guess": "PREQUEL"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "BRINE"
+        },
+        {
+          "word": "6A",
+          "guess": "COLOGNE"
+        },
+        {
+          "word": "7A",
+          "guess": "LUDWIG"
+        },
+        {
+          "word": "2D",
+          "guess": "MOYES"
+        },
+        {
+          "word": "5A",
+          "guess": "SPURS"
+        },
+        {
+          "word": "1A",
+          "guess": "LUMLEY"
+        },
+        {
+          "word": "3D",
+          "guess": "SPECIAL"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-3",
+  "news_date": "2026-12-28",
+  "grid": [
+    "###M#####",
+    "R#KANTARA",
+    "A##D##M#R",
+    "S##U##O#T",
+    "HYPE##R#E",
+    "F##KIKI#T",
+    "O##E##M#A",
+    "R########",
+    "DRIBBLES#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "MADUEKE",
+      "clue": "His rebound effort met Canvot's block as Arsenal drew at Palace",
+      "topic": "sports",
+      "source": {
+        "title": "David Raya feels Premier League is harder after latest hit to Arsenal’s title defence",
+        "url": "https://www.theguardian.com/football/2026/dec/28/david-raya-feels-premier-league-harder-arsenal-title-defence",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "RASHFORD",
+      "clue": "Man Pochettino wants to keep at United despite Bayern interest",
+      "topic": "sports",
+      "source": {
+        "title": "Pochettino wants Rashford to stay at Manchester United amid Bayern interest",
+        "url": "https://www.theguardian.com/football/2026/dec/27/mauricio-pochettino-marcus-rashford-manchester-united-nottingham-forest-premier-league-bayern-munich",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 3,
+      "answer": "KANTARA",
+      "clue": "Earlier film from the team behind Ganesh's coffee-cup first look",
+      "topic": "entertainment",
+      "source": {
+        "title": "Hombale Films announces new Kannada film with Ganesh",
+        "url": "https://www.thehindu.com/entertainment/movies/hombale-films-announces-new-kannada-film-with-ganesh/article71865033.ece",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "AMORIM",
+      "clue": "Brazilian who said squeezed Cuba was suffering almost a genocide",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Brazil leads leftwing Latin America in denouncing Trump’s Cuba attack",
+        "url": "https://www.theguardian.com/world/2026/dec/28/brazil-leftwing-latin-america-denounce-trump-cuba-attack",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "ARTETA",
+      "clue": "He's left fuming at sloppiness after a Palace draw",
+      "topic": "sports",
+      "source": {
+        "title": "Arteta fumes at sloppy Arsenal after Palace draw",
+        "url": "https://www.thehindu.com/sport/football/arteta-fumes-at-sloppy-arsenal-after-palace-draw/article71866391.ece",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "HYPE",
+      "clue": "What Nils Pratley wonders if bitcoin ran out of",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Was 2026 the year that bitcoin ran out of hype? | Nils Pratley",
+        "url": "https://www.theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 4,
+      "answer": "KIKI",
+      "clue": "Whose film is a feelgood fix for one writer's lost direction",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Whenever I feel like I’ve lost my direction’: why Kiki’s Delivery Service is my feelgood movie",
+        "url": "https://www.theguardian.com/film/2026/dec/28/kikis-delivery-service-hayao-miyazaki-feelgood-movie",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "DRIBBLES",
+      "clue": "They join a 75-yard golazo in the year's goal highlights",
+      "topic": "sports",
+      "source": {
+        "title": "Goals of the year 2026: mazy dribbles, World Cup wonders and a 75-yard golazo",
+        "url": "https://www.theguardian.com/football/2026/dec/28/goals-of-the-year-2026-mazy-dribbles-world-cup-wonders-and-a-75-yard-golazo",
+        "published_date": "2026-12-28"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "RASHFORD"
+        },
+        {
+          "word": "5D",
+          "guess": "ARTETA"
+        },
+        {
+          "word": "4D",
+          "guess": "BRAZIL"
+        },
+        {
+          "word": "7A",
+          "guess": "KIKI"
+        },
+        {
+          "word": "6A",
+          "guess": "HYPE"
+        },
+        {
+          "word": "8A",
+          "guess": "DRIBBLES"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "RASHFORD"
+        },
+        {
+          "word": "5D",
+          "guess": "ARTETA"
+        },
+        {
+          "word": "6A",
+          "guess": "HYPE"
+        },
+        {
+          "word": "7A",
+          "guess": "KIKI"
+        },
+        {
+          "word": "8A",
+          "guess": "DRIBBLES"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "RASHFORD"
+        },
+        {
+          "word": "5D",
+          "guess": "ARTETA"
+        },
+        {
+          "word": "6A",
+          "guess": "HYPE"
+        },
+        {
+          "word": "7A",
+          "guess": "KIKI"
+        },
+        {
+          "word": "8A",
+          "guess": "DRIBBLES"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-3",
+  "news_date": "2026-12-28",
+  "grid": [
+    "CHECKER##",
+    "#A####U##",
+    "#N#GHIBLI",
+    "#D####I##",
+    "#B###JOBS",
+    "#A#####O#",
+    "#L##DEVON",
+    "#L#####T#",
+    "##SLEIGH#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "CHECKER",
+      "clue": "Second pair of eyes approving the maker's list before money moves",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Could the Bank of Maharashtra have thwarted the cyber-attack?",
+        "url": "https://www.thehindu.com/sci-tech/science/could-the-bank-of-maharashtra-have-thwarted-the-cyber-attack/article71851284.ece",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "HANDBALL",
+      "clue": "Touchy offence Palace's boss alleged in Havertz's goal",
+      "topic": "sports",
+      "source": {
+        "title": "Arteta fumes at sloppy Arsenal after Palace draw",
+        "url": "https://www.thehindu.com/sport/football/arteta-fumes-at-sloppy-arsenal-after-palace-draw/article71866391.ece",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "RUBIO",
+      "clue": "Secretary of state with Cuban parents, sounding like a gem, oh!",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Trump doubles down on aggressive foreign policy with strikes that dare Cuba to respond",
+        "url": "https://www.theguardian.com/world/2026/dec/28/donald-trump-aggressive-foreign-policy-strikes-dare-cuba-respond",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 4,
+      "answer": "GHIBLI",
+      "clue": "Studio behind Miyazaki's young-witch tale, Kiki's Delivery Service",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Whenever I feel like I’ve lost my direction’: why Kiki’s Delivery Service is my feelgood movie",
+        "url": "https://www.theguardian.com/film/2026/dec/28/kikis-delivery-service-hayao-miyazaki-feelgood-movie",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 6,
+      "answer": "JOBS",
+      "clue": "Not tweets: thousands of these Poundstretcher posts are in peril",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Poundstretcher nears administration, putting thousands of jobs at risk",
+        "url": "https://www.theguardian.com/business/2026/dec/28/poundstretcher-nears-administration-thousands-of-jobs-at-risk",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 8,
+      "answer": "BOOTH",
+      "clue": "Surname of Brad Pitt's Cliff, back for further mis-adventures",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘The Further Mis-Adventures of Cliff Booth’ movie review: Brad Pitt coasts on a tide of sunshine, stellar sound and sparkling dialogue",
+        "url": "https://www.thehindu.com/entertainment/movies/the-further-mis-adventures-of-cliff-booth-movie-review-brad-pitt-quentin-tarantino-david-fincher-once-upon-a-time-in-hollywood/article71864757.ece",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 5,
+      "answer": "DEVON",
+      "clue": "Cream-tea county where beating Saracens never loses its novelty",
+      "topic": "sports",
+      "source": {
+        "title": "Slade delivers another Christmas hit for Exeter with tense win against Saracens",
+        "url": "https://www.theguardian.com/sport/2026/dec/27/exeter-saracens-prem-rugby-union-match-report",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "SLEIGH",
+      "clue": "Festive ride Frank Ocean, in dreamy falsetto, offers to help take over",
+      "topic": "entertainment",
+      "source": {
+        "title": "Frank Ocean’s first song in six years stunningly evokes Christmas heartache – and new year’s resolve",
+        "url": "https://www.theguardian.com/music/2026/dec/28/frank-ocean-first-song-in-six-years-untitled-review",
+        "published_date": "2026-12-28"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "HANDBALL"
+        },
+        {
+          "word": "6D",
+          "guess": "BOOTH"
+        },
+        {
+          "word": "4A",
+          "guess": "GHIBLI"
+        },
+        {
+          "word": "5A",
+          "guess": "JOBS"
+        },
+        {
+          "word": "7A",
+          "guess": "DEVON"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "GHIBLI"
+        },
+        {
+          "word": "6D",
+          "guess": "BOOTH"
+        },
+        {
+          "word": "5A",
+          "guess": "JOBS"
+        },
+        {
+          "word": "3D",
+          "guess": "RUBIO"
+        },
+        {
+          "word": "7A",
+          "guess": "DEVON"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "CHECKER"
+        },
+        {
+          "word": "6D",
+          "guess": "BOOTH"
+        },
+        {
+          "word": "3D",
+          "guess": "RUBIO"
+        },
+        {
+          "word": "5A",
+          "guess": "JOBS"
+        },
+        {
+          "word": "7A",
+          "guess": "DEVON"
+        },
+        {
+          "word": "8A",
+          "guess": "SLEIGH"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

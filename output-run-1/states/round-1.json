@@ -1,0 +1,120 @@
+{
+  "round": 1,
+  "stats": {
+    "headline/plain/other": {
+      "sports_fan": [
+        1,
+        1
+      ],
+      "current_affairs_fan": [
+        1,
+        1
+      ]
+    },
+    "headline/tricky/other": {
+      "sports_fan": [
+        1,
+        1
+      ],
+      "entertainment_fan": [
+        1,
+        1
+      ]
+    },
+    "lead/plain/other": {
+      "sports_fan": [
+        1,
+        1
+      ],
+      "current_affairs_fan": [
+        1,
+        1
+      ]
+    },
+    "lead/tricky/other": {
+      "sports_fan": [
+        1,
+        2
+      ],
+      "entertainment_fan": [
+        1,
+        1
+      ],
+      "current_affairs_fan": [
+        0,
+        1
+      ]
+    },
+    "deep/plain/other": {
+      "sports_fan": [
+        0,
+        1
+      ],
+      "entertainment_fan": [
+        1,
+        1
+      ],
+      "current_affairs_fan": [
+        2,
+        2
+      ]
+    },
+    "deep/plain/own": {
+      "sports_fan": [
+        1,
+        1
+      ],
+      "entertainment_fan": [
+        1,
+        1
+      ]
+    },
+    "deep/tricky/own": {
+      "sports_fan": [
+        1,
+        1
+      ]
+    },
+    "headline/plain/own": {
+      "entertainment_fan": [
+        1,
+        1
+      ]
+    },
+    "lead/plain/own": {
+      "entertainment_fan": [
+        1,
+        1
+      ]
+    },
+    "lead/tricky/own": {
+      "entertainment_fan": [
+        1,
+        1
+      ],
+      "current_affairs_fan": [
+        0,
+        1
+      ]
+    },
+    "deep/tricky/other": {
+      "entertainment_fan": [
+        0,
+        1
+      ],
+      "current_affairs_fan": [
+        0,
+        1
+      ]
+    },
+    "headline/tricky/own": {
+      "current_affairs_fan": [
+        1,
+        1
+      ]
+    }
+  },
+  "rules": [
+    "Pair any specialist reference with a plain description of the answer's meaning or role, so non-followers can reason towards it."
+  ]
+}

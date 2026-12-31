@@ -1,0 +1,252 @@
+{
+  "puzzle_id": "round-5",
+  "news_date": "2026-12-30",
+  "grid": [
+    "####P####",
+    "####E####",
+    "#BURNHAM#",
+    "#U##S#D##",
+    "#M#SOLAR#",
+    "#R####N#J",
+    "#A#SURIYA",
+    "#H######D",
+    "###CLAUDE"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "PENSO",
+      "clue": "Referee who teamed with Nesbitt and Mayo for a World Cup first",
+      "topic": "sports",
+      "source": {
+        "title": "‘It still shocks me to think about’: Kathryn Nesbitt on making World Cup history with all-female referee crew",
+        "url": "https://www.theguardian.com/football/2026/dec/30/kathryn-nesbitt-world-cup-female-referees",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "BURNHAM",
+      "clue": "Politician who pulled his punches over Trump's Cuba strikes",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Burnham avoids risk of retaliation by pulling punches over Trump’s Cuba strikes",
+        "url": "https://www.theguardian.com/politics/2026/dec/29/andy-burnham-avoids-risk-of-retaliation-by-pulling-punches-over-trumps-cuba-strikes-",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "BUMRAH",
+      "clue": "Cricketer hailed as a postman who seldom fails to deliver",
+      "topic": "sports",
+      "source": {
+        "title": "Bumrah — the postman who seldom fails to deliver",
+        "url": "https://www.thehindu.com/sport/cricket/bumrah-the-postman-who-seldom-fails-to-deliver/article71721126.ece",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "ADANI",
+      "clue": "Business group claiming no role in projects covering 42,455 listed acres",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Adani rejects Congress claim of 1.5 lakh acres of Adivasi land gift, says 42,455 acres in list linked to projects it has no role in",
+        "url": "https://www.thehindu.com/business/Industry/adani-rejects-congress-claim-of-15-lakh-acres-of-adivasi-land-gift-says-42455-acres-in-list-linked-to-projects-it-has-no-role-in/article71874049.ece",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 5,
+      "col": 4,
+      "answer": "SOLAR",
+      "clue": "Energy type getting more government cash while wind and hydro get less",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Govt. expenditure on solar energy development rises while wind and hydro spends fall",
+        "url": "https://www.thehindu.com/news/national/govt-expenditure-on-solar-energy-development-rises-while-wind-and-hydro-spends-fall/article71872752.ece",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 6,
+      "col": 9,
+      "answer": "JADE",
+      "clue": "As India pressed play on C-dramas, one title was pursuing this",
+      "topic": "entertainment",
+      "source": {
+        "title": "C-Dramas of 2026: From ‘Pursuit of Jade’ to ‘The Early Spring’, the year India pressed play",
+        "url": "https://www.thehindu.com/entertainment/c-dramas-of-2026-top-c-dramas-the-pursuit-of-jade-the-early-spring-the-lament-of-autumn/article71871802.ece",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 4,
+      "answer": "SURIYA",
+      "clue": "Actor credited with rewriting stardom's rules in Tamil cinema's standout year",
+      "topic": "entertainment",
+      "source": {
+        "title": "What to expect from Tamil cinema in 2027: Rising stars and fresh collaborations",
+        "url": "https://www.thehindu.com/entertainment/movies/tamil-cinema-2027-rajinikanth-dharman-ajith-kumar-dare-devil-arasan-seyon-inji-vellam-vettuvam-sandiyar-dhanush/article71861499.ece",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "CLAUDE",
+      "clue": "Chatbot whose maker revealed its agents aided an Iranian opposition campaign",
+      "topic": "current_affairs",
+      "source": {
+        "title": "AI agents could be tasked with running disinformation drives, experts warn",
+        "url": "https://www.theguardian.com/technology/2026/dec/30/ai-agents-artificial-intelligence-automated-disinformation",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "BUMRAH"
+        },
+        {
+          "word": "2A",
+          "guess": "BURNHAM"
+        },
+        {
+          "word": "3D",
+          "guess": "ADANI"
+        },
+        {
+          "word": "4A",
+          "guess": "SOLAR"
+        },
+        {
+          "word": "7A",
+          "guess": "GEMINI"
+        },
+        {
+          "word": "5D",
+          "guess": "JADE"
+        },
+        {
+          "word": "7A",
+          "guess": "CLAUDE"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "BURNHAM"
+        },
+        {
+          "word": "2D",
+          "guess": "BUMRAH"
+        },
+        {
+          "word": "3D",
+          "guess": "ADANI"
+        },
+        {
+          "word": "4A",
+          "guess": "SOLAR"
+        },
+        {
+          "word": "5D",
+          "guess": "JADE"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "BURNHAM"
+        },
+        {
+          "word": "2D",
+          "guess": "BUMRAH"
+        },
+        {
+          "word": "3D",
+          "guess": "ADANI"
+        },
+        {
+          "word": "4A",
+          "guess": "SOLAR"
+        },
+        {
+          "word": "5D",
+          "guess": "JADE"
+        },
+        {
+          "word": "7A",
+          "guess": "CLAUDE"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

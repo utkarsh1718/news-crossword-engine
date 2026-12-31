@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trial",
+  "news_date": "2026-12-30",
+  "grid": [
+    "#########",
+    "#AGARKAR#",
+    "M#E######",
+    "Y#N##G###",
+    "SKIPPER##",
+    "U#U##M#J#",
+    "R#SURIYA#",
+    "U####N#D#",
+    "#ADANI#E#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 2,
+      "col": 2,
+      "answer": "AGARKAR",
+      "clue": "Ajit who's wishing Australia a big fat zero in 2027",
+      "topic": "sports",
+      "source": {
+        "title": "Ajit Agarkar's big 2027 wish for India: 5-0 Border-Gavaskar Trophy whitewash against Australia",
+        "url": "https://www.hindustantimes.com/cricket/ajit-agarkars-big-2027-wish-for-india-5-0-border-gavaskar-trophy-whitewash-against-australia-101798632099919.html",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "GENIUS",
+      "clue": "Einstein-like brilliance a letter writer hears in German experimental music",
+      "topic": "entertainment",
+      "source": {
+        "title": "Cosmic rockin' around the Christmas tree | Brief letters",
+        "url": "https://www.theguardian.com/music/2026/dec/30/cosmic-rockin-around-the-christmas-tree",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "MYSURU",
+      "clue": "City, now officially spelt with two Us, where Wednesday's races were cancelled",
+      "topic": "sports",
+      "source": {
+        "title": "Mysuru races for Wednesday cancelled",
+        "url": "https://www.thehindu.com/sport/races/mysuru-races-for-wednesday-cancelled/article71873349.ece",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 6,
+      "answer": "GEMINI",
+      "clue": "Google's starry-named AI that had code copied by an intruder",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Google reports cyber intrusion, says attacker copied code from two Gemini AI models",
+        "url": "https://www.thehindu.com/sci-tech/technology/google-reports-cyber-intrusion-says-attacker-copied-code-from-two-gemini-ai-models/article71870178.ece",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "SKIPPER",
+      "clue": "Garg's role leading UP, though no rope-jumping is required",
+      "topic": "sports",
+      "source": {
+        "title": "After a long time, Priyam Garg finds the right path again",
+        "url": "https://www.hindustantimes.com/cricket/after-a-long-time-priyam-garg-finds-the-right-path-again-101798637894471.html",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 8,
+      "answer": "JADE",
+      "clue": "Green stone being chased in a 2026 C-drama title",
+      "topic": "entertainment",
+      "source": {
+        "title": "C-Dramas of 2026: From ‘Pursuit of Jade’ to ‘The Early Spring’, the year India pressed play",
+        "url": "https://www.thehindu.com/entertainment/c-dramas-of-2026-top-c-dramas-the-pursuit-of-jade-the-early-spring-the-lament-of-autumn/article71871802.ece",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 3,
+      "answer": "SURIYA",
+      "clue": "Tamil star hailed for rewriting the rules of stardom in 2026",
+      "topic": "entertainment",
+      "source": {
+        "title": "What to expect from Tamil cinema in 2027: Rising stars and fresh collaborations",
+        "url": "https://www.thehindu.com/entertainment/movies/tamil-cinema-2027-rajinikanth-dharman-ajith-kumar-dare-devil-arasan-seyon-inji-vellam-vettuvam-sandiyar-dhanush/article71861499.ece",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "ADANI",
+      "clue": "Group rejecting Congress's claim of a huge Adivasi land gift",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Adani rejects Congress claim of 1.5 lakh acres of Adivasi land gift, says 42,455 acres in list linked to projects it has no role in",
+        "url": "https://www.thehindu.com/business/Industry/adani-rejects-congress-claim-of-15-lakh-acres-of-adivasi-land-gift-says-42455-acres-in-list-linked-to-projects-it-has-no-role-in/article71874049.ece",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "AGARKAR"
+        },
+        {
+          "word": "3D",
+          "guess": "MYSURU"
+        },
+        {
+          "word": "4D",
+          "guess": "GEMINI"
+        },
+        {
+          "word": "8A",
+          "guess": "ADANI"
+        },
+        {
+          "word": "6D",
+          "guess": "JADE"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "MYSURU"
+        },
+        {
+          "word": "4D",
+          "guess": "GEMINI"
+        },
+        {
+          "word": "6D",
+          "guess": "JADE"
+        },
+        {
+          "word": "8A",
+          "guess": "ADANI"
+        },
+        {
+          "word": "1A",
+          "guess": "AGARKAR"
+        },
+        {
+          "word": "2D",
+          "guess": "GENIUS"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "MYSURU"
+        },
+        {
+          "word": "8A",
+          "guess": "ADANI"
+        },
+        {
+          "word": "1A",
+          "guess": "AGARKAR"
+        },
+        {
+          "word": "6D",
+          "guess": "JADE"
+        },
+        {
+          "word": "4D",
+          "guess": "GEMINI"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

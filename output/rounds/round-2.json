@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-2",
+  "news_date": "2026-12-27",
+  "grid": [
+    "###ARCHER",
+    "##F#Y####",
+    "#OURA#I##",
+    "##M#N#C##",
+    "#PIRATE##",
+    "##N#I#L##",
+    "NIGERIA##",
+    "######N##",
+    "#ESSIEDU#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "answer": "ARCHER",
+      "clue": "Bow-and-arrow marksman, and surname of England quick Jofra",
+      "topic": "sports",
+      "source": {
+        "title": "Gus Atkinson rescues England with bat in second Test before South Africa dig in",
+        "url": "https://www.theguardian.com/sport/2026/dec/27/south-africa-england-second-test-day-two-match-report-cricket",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "RYANAIR",
+      "clue": "Airline whose press conference gave one man seven unprompted minutes",
+      "topic": "current_affairs",
+      "source": {
+        "title": "UK air traffic control boss: ‘99.9% of the time it doesn’t go wrong’",
+        "url": "https://www.theguardian.com/world/2026/dec/27/uk-air-traffic-control-nats-bosscalls-to-quit-martin-rolfe-caa",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "FUMING",
+      "clue": "How Egan's controversial goal for Hull left Liverpool's Iraola",
+      "topic": "sports",
+      "source": {
+        "title": "Liverpool’s Iraola left fuming as Egan earns Hull point with controversial goal",
+        "url": "https://www.theguardian.com/football/2026/dec/26/hull-liverpool-premier-league-match-report",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "OURA",
+      "clue": "Tech brand joining MacBook Neo among an editor's standout 2026 gadgets",
+      "topic": "current_affairs",
+      "source": {
+        "title": "MacBook Neo and Oura Ring 5: standout gadgets of 2026, as tested by our consumer tech editor",
+        "url": "https://www.theguardian.com/technology/2026/dec/27/best-gadgets-2026-apple-macbook-neo-oura-ring-5",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "ICELAND",
+      "clue": "Country whose bathing culture made news, hygiene rules and all",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Hot springs, hot tubs and hygiene rules: Iceland’s bathing culture",
+        "url": "https://www.theguardian.com/world/2026/dec/27/hot-springs-hot-tubs-hygiene-rules-iceland-bathing-culture",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "PIRATE",
+      "clue": "Kind of radio where someone \"made it look like a tree\"",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘I made it look like a tree’: pirate radio buffs want urgent action to save London’s hidden transmitters",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/27/radio-buffs-call-for-urgent-action-to-save-london-hidden-transmittors",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "NIGERIA",
+      "clue": "Country where a president nicknamed 'T-Pain' is seeking re-election",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
+        "url": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "ESSIEDU",
+      "clue": "Actor hailed as \"top casting\" in a year's-worst-letdowns TV roundup",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘The ick to end all icks!’ It’s the TV letdowns of the year",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/27/tv-letdowns-flops-2026",
+        "published_date": "2026-12-27"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "ARCHER"
+        },
+        {
+          "word": "3D",
+          "guess": "FUMING"
+        },
+        {
+          "word": "5D",
+          "guess": "ICELAND"
+        },
+        {
+          "word": "6A",
+          "guess": "PIRATE"
+        },
+        {
+          "word": "7A",
+          "guess": "NIGERIA"
+        },
+        {
+          "word": "4A",
+          "guess": "OURA"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "ARCHER"
+        },
+        {
+          "word": "3D",
+          "guess": "FUMING"
+        },
+        {
+          "word": "5D",
+          "guess": "ICELAND"
+        },
+        {
+          "word": "6A",
+          "guess": "PIRATE"
+        },
+        {
+          "word": "7A",
+          "guess": "NIGERIA"
+        },
+        {
+          "word": "4A",
+          "guess": "OURA"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "RYANAIR"
+        },
+        {
+          "word": "3D",
+          "guess": "FUMING"
+        },
+        {
+          "word": "5D",
+          "guess": "ICELAND"
+        },
+        {
+          "word": "6A",
+          "guess": "PIRATE"
+        },
+        {
+          "word": "7A",
+          "guess": "NIGERIA"
+        },
+        {
+          "word": "1A",
+          "guess": "ARCHER"
+        },
+        {
+          "word": "4A",
+          "guess": "OURA"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "round": 2,
+  "stats": {
+    "story/other": {
+      "sports_fan": [
+        0.0,
+        2.85
+      ],
+      "entertainment_fan": [
+        0.0,
+        2.85
+      ],
+      "current_affairs_fan": [
+        0.0,
+        3.7
+      ]
+    },
+    "defined/other": {
+      "sports_fan": [
+        1.7,
+        2.7
+      ],
+      "entertainment_fan": [
+        0.85,
+        0.85
+      ],
+      "current_affairs_fan": [
+        1.85,
+        1.85
+      ]
+    },
+    "detail/own": {
+      "sports_fan": [
+        0.85,
+        0.85
+      ]
+    },
+    "story/own": {
+      "sports_fan": [
+        1.85,
+        1.85
+      ],
+      "entertainment_fan": [
+        1.85,
+        1.85
+      ],
+      "current_affairs_fan": [
+        1,
+        1
+      ]
+    },
+    "headline/own": {
+      "sports_fan": [
+        4.7,
+        4.7
+      ],
+      "current_affairs_fan": [
+        1.85,
+        1.85
+      ]
+    },
+    "headline/other": {
+      "sports_fan": [
+        1.85,
+        1.85
+      ],
+      "entertainment_fan": [
+        6.55,
+        6.55
+      ],
+      "current_affairs_fan": [
+        4.7,
+        4.7
+      ]
+    },
+    "defined/own": {
+      "entertainment_fan": [
+        1.85,
+        1.85
+      ],
+      "current_affairs_fan": [
+        0.85,
+        0.85
+      ]
+    },
+    "detail/other": {
+      "entertainment_fan": [
+        0.0,
+        0.85
+      ],
+      "current_affairs_fan": [
+        0.0,
+        0.85
+      ]
+    }
+  },
+  "rules": [
+    "[headline] Choose answers that require knowing the headline's story; reject clues solvable through general knowledge, familiar phrases or a plain description."
+  ]
+}

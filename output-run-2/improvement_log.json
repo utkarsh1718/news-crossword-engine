@@ -1,0 +1,143 @@
+[
+  {
+    "round": 1,
+    "news_date": "2026-12-26",
+    "words_solved": {
+      "sports_fan": 7,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 5
+    },
+    "personas_on_target": 2,
+    "words_off_target": 1,
+    "chance_on_target_before_play": {
+      "sports_fan": 0.33,
+      "entertainment_fan": 0.33,
+      "current_affairs_fan": 0.33
+    },
+    "clue_mix_used": {
+      "current_affairs/defined": 1,
+      "current_affairs/headline": 1,
+      "entertainment/defined": 1,
+      "entertainment/story": 1,
+      "sports/detail": 1,
+      "sports/headline": 2,
+      "sports/story": 1
+    },
+    "creator_changed": {
+      "solve_rates_updated": {
+        "defined/other": "unknown -> 100%",
+        "defined/own": "unknown -> 100%",
+        "detail/other": "unknown -> 0%",
+        "detail/own": "unknown -> 100%",
+        "headline/other": "unknown -> 100%",
+        "headline/own": "unknown -> 100%",
+        "story/other": "unknown -> 0%",
+        "story/own": "unknown -> 100%"
+      },
+      "rulebook": [
+        "Added rule: [headline] Choose answers that require knowing the headline's story; reject clues solvable through general knowledge, familiar phrases or a plain description."
+      ],
+      "clue_mix_it_now_prefers": {
+        "current_affairs/headline": 1,
+        "current_affairs/story": 1,
+        "entertainment/headline": 1,
+        "entertainment/story": 1,
+        "sports/headline": 3,
+        "sports/story": 1
+      }
+    },
+    "diagnosis": "All three headline clues were solved by every fan against an expected 50%, apparently because general knowledge (3D, 6A) or a stock phrase (8A) gave the answer without the story. The story and detail clues were each solved only by the matching fan, and the defined solves alone are too little evidence for a rule.",
+    "rulebook_after": [
+      "[headline] Choose answers that require knowing the headline's story; reject clues solvable through general knowledge, familiar phrases or a plain description."
+    ]
+  },
+  {
+    "round": 2,
+    "news_date": "2026-12-27",
+    "words_solved": {
+      "sports_fan": 5,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 6
+    },
+    "personas_on_target": 3,
+    "words_off_target": 0,
+    "chance_on_target_before_play": {
+      "sports_fan": 0.76,
+      "entertainment_fan": 0.78,
+      "current_affairs_fan": 0.78
+    },
+    "clue_mix_used": {
+      "current_affairs/headline": 1,
+      "current_affairs/story": 1,
+      "entertainment/defined": 1,
+      "entertainment/story": 1,
+      "sports/headline": 3,
+      "sports/story": 1
+    },
+    "creator_changed": {
+      "solve_rates_updated": {
+        "defined/other": "100% -> 81%"
+      },
+      "rulebook": [
+        "No rule change"
+      ],
+      "clue_mix_it_now_prefers": {
+        "current_affairs/headline": 1,
+        "current_affairs/story": 1,
+        "entertainment/headline": 1,
+        "entertainment/story": 1,
+        "sports/headline": 3,
+        "sports/story": 1
+      }
+    },
+    "diagnosis": "Results closely matched expectations: the story clues split as planned and the headline clues were solved as often as predicted. The only notable miss was 3D (90% expected, left blank by a solver who gave up), which is too weak to show a wording fault or justify a rule change.",
+    "rulebook_after": [
+      "[headline] Choose answers that require knowing the headline's story; reject clues solvable through general knowledge, familiar phrases or a plain description."
+    ]
+  },
+  {
+    "round": 3,
+    "news_date": "2026-12-28",
+    "words_solved": {
+      "sports_fan": 5,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 5
+    },
+    "personas_on_target": 3,
+    "words_off_target": 0,
+    "chance_on_target_before_play": {
+      "sports_fan": 0.9,
+      "entertainment_fan": 0.91,
+      "current_affairs_fan": 0.92
+    },
+    "clue_mix_used": {
+      "current_affairs/headline": 1,
+      "current_affairs/story": 1,
+      "entertainment/headline": 1,
+      "entertainment/story": 1,
+      "sports/headline": 3,
+      "sports/story": 1
+    },
+    "creator_changed": {
+      "solve_rates_updated": {
+        "story/own": "100% -> 57%"
+      },
+      "rulebook": [
+        "Added rule: [story] Answer with the person or thing central to the article's main point, never a passing participant, side credit or minor quoted voice."
+      ],
+      "clue_mix_it_now_prefers": {
+        "current_affairs/headline": 1,
+        "current_affairs/story": 1,
+        "entertainment/headline": 1,
+        "entertainment/story": 1,
+        "sports/headline": 3,
+        "sports/story": 1
+      }
+    },
+    "diagnosis": "All three story clues failed their target fans (expected 89–91%) because they asked for a blocked-shot participant, an earlier film and a quoted speaker's name, with one off-target guess (BRAZIL); headline clues matched expectations, so rule 1 stays unchanged.",
+    "rulebook_after": [
+      "[headline] Choose answers that require knowing the headline's story; reject clues solvable through general knowledge, familiar phrases or a plain description.",
+      "[story] Answer with the person or thing central to the article's main point, never a passing participant, side credit or minor quoted voice."
+    ]
+  }
+]

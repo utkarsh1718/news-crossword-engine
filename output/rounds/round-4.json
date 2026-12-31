@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-4",
+  "news_date": "2026-12-29",
+  "grid": [
+    "#M######C",
+    "PUPPY###R",
+    "#M####R#Y",
+    "#B####I#P",
+    "#ALTMAN#T",
+    "#I#E##K#O",
+    "###N#HUBS",
+    "GAMER####",
+    "###O#####"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "MUMBAI",
+      "clue": "Cricket side that squeaked past Haryana by just six runs",
+      "topic": "sports",
+      "source": {
+        "title": "Hazare Trophy: Mumbai takes group B top spot after squeaking past Haryana by six runs",
+        "url": "https://www.thehindu.com/sport/cricket/hazare-trophy-mumbai-takes-group-b-top-spot-after-squeaking-past-haryana-by-six-runs/article71869426.ece",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "CRYPTOS",
+      "clue": "Finance items India isn't ready to fully regulate, says parliamentary panel",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India is not prepared for comprehensive regulation of cryptos, finds Parliamentary Standing Committee",
+        "url": "https://www.thehindu.com/business/Economy/india-is-not-prepared-for-comprehensive-regulation-of-cryptos-finds-parliamentary-standing-committee/article71868849.ece",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "PUPPY",
+      "clue": "Vatican publishes photos of new papal ___ named Max",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Vatican publishes photos of new papal puppy Max",
+        "url": "https://www.theguardian.com/world/2026/dec/29/vatican-photos-papal-puppy-max-pope-leo",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "RINKU",
+      "clue": "Batter left unbeaten on 125 as U.P. reached the last eight",
+      "topic": "sports",
+      "source": {
+        "title": "Vijay Hazare Trophy: Gallant Pondicherry falls short; U.P. makes the last eight",
+        "url": "https://www.thehindu.com/sport/cricket/vijay-hazare-trophy-gallant-pondicherry-falls-short-up-makes-the-last-eight/article71870030.ece",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "ALTMAN",
+      "clue": "Tech boss a 2027 film preview likens, in passing, to Jensen Huang",
+      "topic": "entertainment",
+      "source": {
+        "title": "Duelling monsters, tech bros and gory possessions: 30 films to look forward to in 2027",
+        "url": "https://www.theguardian.com/film/2026/dec/29/30-films-to-look-forward-to-in-2027",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 4,
+      "answer": "TENEO",
+      "clue": "Advisory firm Poundstretcher enlisted in November to hunt for buyers",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Poundstretcher puts administrators on notice, with 3,000 jobs at risk",
+        "url": "https://www.theguardian.com/business/2026/dec/29/poundstretcher-puts-administrators-on-notice-with-3000-jobs-at-risk",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 6,
+      "answer": "HUBS",
+      "clue": "Places being asked if they really fill shuttered branches' gap",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Are banking hubs doing enough to fill the gap left by shuttered bank branches?",
+        "url": "https://www.theguardian.com/business/2026/dec/29/banking-hubs-bank-branch-closures-uk-high-street",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "GAMER",
+      "clue": "The brand of cinema hailed for its best year yet in 2026",
+      "topic": "entertainment",
+      "source": {
+        "title": "Why 2026 was the best year for gamer cinema yet",
+        "url": "https://www.theguardian.com/film/2026/dec/29/why-2026-was-the-best-year-for-gamer-cinema-yet",
+        "published_date": "2026-12-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "MUMBAI"
+        },
+        {
+          "word": "2D",
+          "guess": "CRYPTOS"
+        },
+        {
+          "word": "3A",
+          "guess": "PUPPY"
+        },
+        {
+          "word": "4D",
+          "guess": "RINKU"
+        },
+        {
+          "word": "8A",
+          "guess": "GAMER"
+        },
+        {
+          "word": "7A",
+          "guess": "HUBS"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "PUPPY"
+        },
+        {
+          "word": "1D",
+          "guess": "MUMBAI"
+        },
+        {
+          "word": "2D",
+          "guess": "CRYPTOS"
+        },
+        {
+          "word": "8A",
+          "guess": "GAMER"
+        },
+        {
+          "word": "7A",
+          "guess": "HUBS"
+        },
+        {
+          "word": "5A",
+          "guess": "ALTMAN"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "MUMBAI"
+        },
+        {
+          "word": "3A",
+          "guess": "PUPPY"
+        },
+        {
+          "word": "2D",
+          "guess": "CRYPTOS"
+        },
+        {
+          "word": "7A",
+          "guess": "HUBS"
+        },
+        {
+          "word": "8A",
+          "guess": "GAMER"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}
